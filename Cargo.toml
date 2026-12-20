@@ -1,0 +1,57 @@
+[workspace]
+members = [".", "tools/schema-pruner"]
+resolver = "3"
+
+[package]
+name = "vanilla-mcdoc-rs"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Hybrid Minecraft Java Edition resource-pack JSON parser, analyzer, version filter, and transformer backed by vanilla-mcdoc"
+repository = "https://github.com/PackOBF/vanilla-mcdoc-rs"
+readme = "README.md"
+keywords = ["minecraft", "resource-pack", "mcdoc", "json", "parser"]
+categories = ["parsing", "game-development"]
+
+[features]
+default = []
+arbitrary_precision = ["serde_json/arbitrary_precision"]
+
+[dependencies]
+regex = "1.11"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[dev-dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls", "json"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[lints.clippy]
+unwrap_used = "warn"
+expect_used = "warn"
+panic = "warn"
+cloned_instead_of_copied = "warn"
+expl_impl_clone_on_copy = "warn"
+float_cmp_const = "warn"
+if_not_else = "warn"
+ignored_unit_patterns = "warn"
+linkedlist = "warn"
+manual_let_else = "warn"
+map_flatten = "warn"
+map_unwrap_or = "warn"
+match_same_arms = "warn"
+mem_forget = "warn"
+missing_const_for_fn = "warn"
+mut_mut = "warn"
+mutex_integer = "warn"
+needless_continue = "warn"
+option_if_let_else = "warn"
+path_buf_push_overwrite = "warn"
+range_plus_one = "warn"
+redundant_clone = "warn"
+redundant_closure_for_method_calls = "warn"
+semicolon_if_nothing_returned = "warn"
+unnecessary_semicolon = "warn"
+unseparated_literal_suffix = "warn"
+use_self = "warn"
+useless_let_if_seq = "warn"

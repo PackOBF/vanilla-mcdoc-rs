@@ -1,0 +1,940 @@
+{
+  "cases": [
+    {
+      "name": "overrides_all_rare_predicates_1_21_1",
+      "kind": "model",
+      "target_version": "1.21.1",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/tool_state_a": "_:m0",
+          "my_pack:item/tool_state_b": "_:m1"
+        },
+        "texture": {
+          "my_pack:item/tool_base": "_:t0"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "item/generated",
+          "path_prefix": null
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:item/tool_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/tool_state_a",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/tool_state_b",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "parent": "minecraft:item/generated",
+        "textures": {
+          "layer0": "my_pack:item/tool_base",
+          "particle": "#layer0"
+        },
+        "overrides": [
+          {
+            "predicate": {
+              "brushing": 1.0,
+              "filled": 0.5,
+              "tooting": 1.0,
+              "trim_type": 0.2,
+              "lefthanded": 1.0,
+              "honey_level": 5.0,
+              "blocking": 1.0,
+              "broken": 0.0,
+              "cast": 1.0,
+              "charged": 1.0,
+              "firework": 0.0,
+              "custom_pred": 42.0
+            },
+            "model": "my_pack:item/tool_state_a"
+          },
+          {
+            "predicate": {
+              "pull": 0.65,
+              "pulling": 1.0,
+              "throwing": 1.0,
+              "angle": 0.25,
+              "time": 0.75,
+              "level": 3.0,
+              "cooldown": 0.5,
+              "damage": 0.125,
+              "damaged": 1.0,
+              "custom_model_data": 100.0,
+              "custom_pred": 99.0
+            },
+            "model": "my_pack:item/tool_state_b"
+          }
+        ]
+      },
+      "expected": "{\"overrides\":[{\"model\":\"_:m0\",\"predicate\":{\"blocking\":1,\"broken\":0,\"brushing\":1,\"cast\":1,\"charged\":1,\"filled\":0.5,\"firework\":0,\"honey_level\":5,\"lefthanded\":1,\"tooting\":1,\"trim_type\":0.2}},{\"model\":\"_:m1\",\"predicate\":{\"angle\":0.25,\"cooldown\":0.5,\"custom_model_data\":100,\"damage\":0.125,\"damaged\":1,\"level\":3,\"pull\":0.65,\"pulling\":1,\"throwing\":1,\"time\":0.75}}],\"parent\":\"minecraft:item/generated\",\"textures\":{\"layer0\":\"_:t0\",\"particle\":\"#layer0\"}}"
+    },
+    {
+      "name": "overrides_filled_stripped_1_21_2",
+      "kind": "model",
+      "target_version": "1.21.2",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/tool_state_a": "_:m0",
+          "my_pack:item/tool_state_b": "_:m1"
+        },
+        "texture": {
+          "my_pack:item/tool_base": "_:t0"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "item/generated",
+          "path_prefix": null
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:item/tool_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/tool_state_a",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/tool_state_b",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "parent": "minecraft:item/generated",
+        "textures": {
+          "layer0": "my_pack:item/tool_base",
+          "particle": "#layer0"
+        },
+        "overrides": [
+          {
+            "predicate": {
+              "brushing": 1.0,
+              "filled": 0.5,
+              "tooting": 1.0,
+              "trim_type": 0.2,
+              "lefthanded": 1.0,
+              "honey_level": 5.0,
+              "blocking": 1.0,
+              "broken": 0.0,
+              "cast": 1.0,
+              "charged": 1.0,
+              "firework": 0.0,
+              "custom_pred": 42.0
+            },
+            "model": "my_pack:item/tool_state_a"
+          },
+          {
+            "predicate": {
+              "pull": 0.65,
+              "pulling": 1.0,
+              "throwing": 1.0,
+              "angle": 0.25,
+              "time": 0.75,
+              "level": 3.0,
+              "cooldown": 0.5,
+              "damage": 0.125,
+              "damaged": 1.0,
+              "custom_model_data": 100.0,
+              "custom_pred": 99.0
+            },
+            "model": "my_pack:item/tool_state_b"
+          }
+        ]
+      },
+      "expected": "{\"overrides\":[{\"model\":\"_:m0\",\"predicate\":{\"blocking\":1,\"broken\":0,\"brushing\":1,\"cast\":1,\"charged\":1,\"firework\":0,\"honey_level\":5,\"lefthanded\":1,\"tooting\":1,\"trim_type\":0.2}},{\"model\":\"_:m1\",\"predicate\":{\"angle\":0.25,\"cooldown\":0.5,\"custom_model_data\":100,\"damage\":0.125,\"damaged\":1,\"level\":3,\"pull\":0.65,\"pulling\":1,\"throwing\":1,\"time\":0.75}}],\"parent\":\"minecraft:item/generated\",\"textures\":{\"layer0\":\"_:t0\",\"particle\":\"#layer0\"}}"
+    },
+    {
+      "name": "overrides_stripped_completely_1_21_4",
+      "kind": "model",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/tool_state_a": "_:m0",
+          "my_pack:item/tool_state_b": "_:m1"
+        },
+        "texture": {
+          "my_pack:item/tool_base": "_:t0"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "item/generated",
+          "path_prefix": null
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:item/tool_base",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "parent": "minecraft:item/generated",
+        "textures": {
+          "layer0": "my_pack:item/tool_base",
+          "particle": "#layer0"
+        },
+        "overrides": [
+          {
+            "predicate": {
+              "brushing": 1.0,
+              "filled": 0.5,
+              "tooting": 1.0,
+              "trim_type": 0.2,
+              "lefthanded": 1.0,
+              "honey_level": 5.0,
+              "blocking": 1.0,
+              "broken": 0.0,
+              "cast": 1.0,
+              "charged": 1.0,
+              "firework": 0.0,
+              "custom_pred": 42.0
+            },
+            "model": "my_pack:item/tool_state_a"
+          },
+          {
+            "predicate": {
+              "pull": 0.65,
+              "pulling": 1.0,
+              "throwing": 1.0,
+              "angle": 0.25,
+              "time": 0.75,
+              "level": 3.0,
+              "cooldown": 0.5,
+              "damage": 0.125,
+              "damaged": 1.0,
+              "custom_model_data": 100.0,
+              "custom_pred": 99.0
+            },
+            "model": "my_pack:item/tool_state_b"
+          }
+        ]
+      },
+      "expected": "{\"parent\":\"minecraft:item/generated\",\"textures\":{\"layer0\":\"_:t0\",\"particle\":\"#layer0\"}}"
+    },
+    {
+      "name": "element_version_bounds_and_clutter_1_21_1",
+      "kind": "model",
+      "target_version": "1.21.1",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {},
+        "texture": {
+          "my_pack:block/lamp": "_:lamp"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "texture",
+          "id": "my_pack:block/lamp",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "credit": "Made with Blockbench",
+        "texture_size": [
+          32,
+          32
+        ],
+        "groups": [
+          {
+            "name": "root",
+            "origin": [
+              8,
+              8,
+              8
+            ],
+            "children": [
+              0
+            ]
+          }
+        ],
+        "textures": {
+          "0": "my_pack:block/lamp",
+          "particle": "#0"
+        },
+        "elements": [
+          {
+            "name": "lamp_core",
+            "__comment": "glowing center cube",
+            "from": [
+              2.0,
+              0.0,
+              2.0
+            ],
+            "to": [
+              14.0,
+              12.0,
+              14.0
+            ],
+            "shade": false,
+            "shade_direction_override": "up",
+            "light_emission": 15.0,
+            "rotation": {
+              "angle": 22.5,
+              "axis": "y",
+              "origin": [
+                8.0,
+                6.0,
+                8.0
+              ],
+              "rescale": true
+            },
+            "faces": {
+              "north": {
+                "uv": [
+                  0.0,
+                  0.0,
+                  16.0,
+                  16.0
+                ],
+                "texture": "#0",
+                "cullface": "north"
+              },
+              "up": {
+                "uv": [
+                  0.0,
+                  0.0,
+                  16.0,
+                  16.0
+                ],
+                "texture": "#0",
+                "rotation": 90.0
+              }
+            }
+          }
+        ]
+      },
+      "expected": "{\"elements\":[{\"faces\":{\"north\":{\"cullface\":\"north\",\"texture\":\"#0\",\"uv\":[0,0,16,16]},\"up\":{\"rotation\":90,\"texture\":\"#0\",\"uv\":[0,0,16,16]}},\"from\":[2,0,2],\"rotation\":{\"angle\":22.5,\"axis\":\"y\",\"origin\":[8,6,8],\"rescale\":true},\"shade\":false,\"to\":[14,12,14]}],\"textures\":{\"0\":\"_:lamp\",\"particle\":\"#0\"}}"
+    },
+    {
+      "name": "element_version_bounds_and_clutter_1_21_4",
+      "kind": "model",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {},
+        "texture": {
+          "my_pack:block/lamp": "_:lamp"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "texture",
+          "id": "my_pack:block/lamp",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "credit": "Made with Blockbench",
+        "texture_size": [
+          32,
+          32
+        ],
+        "groups": [
+          {
+            "name": "root",
+            "origin": [
+              8,
+              8,
+              8
+            ],
+            "children": [
+              0
+            ]
+          }
+        ],
+        "textures": {
+          "0": "my_pack:block/lamp",
+          "particle": "#0"
+        },
+        "elements": [
+          {
+            "name": "lamp_core",
+            "__comment": "glowing center cube",
+            "from": [
+              2.0,
+              0.0,
+              2.0
+            ],
+            "to": [
+              14.0,
+              12.0,
+              14.0
+            ],
+            "shade": false,
+            "shade_direction_override": "up",
+            "light_emission": 15.0,
+            "rotation": {
+              "angle": 22.5,
+              "axis": "y",
+              "origin": [
+                8.0,
+                6.0,
+                8.0
+              ],
+              "rescale": true
+            },
+            "faces": {
+              "north": {
+                "uv": [
+                  0.0,
+                  0.0,
+                  16.0,
+                  16.0
+                ],
+                "texture": "#0",
+                "cullface": "north"
+              },
+              "up": {
+                "uv": [
+                  0.0,
+                  0.0,
+                  16.0,
+                  16.0
+                ],
+                "texture": "#0",
+                "rotation": 90.0
+              }
+            }
+          }
+        ]
+      },
+      "expected": "{\"elements\":[{\"faces\":{\"north\":{\"cullface\":\"north\",\"texture\":\"#0\",\"uv\":[0,0,16,16]},\"up\":{\"rotation\":90,\"texture\":\"#0\",\"uv\":[0,0,16,16]}},\"from\":[2,0,2],\"light_emission\":15,\"rotation\":{\"angle\":22.5,\"axis\":\"y\",\"origin\":[8,6,8],\"rescale\":true},\"shade\":false,\"to\":[14,12,14]}],\"textures\":{\"0\":\"_:lamp\",\"particle\":\"#0\"}}"
+    },
+    {
+      "name": "element_version_bounds_and_clutter_26_3",
+      "kind": "model",
+      "target_version": "26.3",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {},
+        "texture": {
+          "my_pack:block/lamp": "_:lamp"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "texture",
+          "id": "my_pack:block/lamp",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "credit": "Made with Blockbench",
+        "texture_size": [
+          32,
+          32
+        ],
+        "groups": [
+          {
+            "name": "root",
+            "origin": [
+              8,
+              8,
+              8
+            ],
+            "children": [
+              0
+            ]
+          }
+        ],
+        "textures": {
+          "0": "my_pack:block/lamp",
+          "particle": "#0"
+        },
+        "elements": [
+          {
+            "name": "lamp_core",
+            "__comment": "glowing center cube",
+            "from": [
+              2.0,
+              0.0,
+              2.0
+            ],
+            "to": [
+              14.0,
+              12.0,
+              14.0
+            ],
+            "shade": false,
+            "shade_direction_override": "up",
+            "light_emission": 15.0,
+            "rotation": {
+              "angle": 22.5,
+              "axis": "y",
+              "origin": [
+                8.0,
+                6.0,
+                8.0
+              ],
+              "rescale": true
+            },
+            "faces": {
+              "north": {
+                "uv": [
+                  0.0,
+                  0.0,
+                  16.0,
+                  16.0
+                ],
+                "texture": "#0",
+                "cullface": "north"
+              },
+              "up": {
+                "uv": [
+                  0.0,
+                  0.0,
+                  16.0,
+                  16.0
+                ],
+                "texture": "#0",
+                "rotation": 90.0
+              }
+            }
+          }
+        ]
+      },
+      "expected": "{\"elements\":[{\"faces\":{\"north\":{\"cullface\":\"north\",\"texture\":\"#0\",\"uv\":[0,0,16,16]},\"up\":{\"rotation\":90,\"texture\":\"#0\",\"uv\":[0,0,16,16]}},\"from\":[2,0,2],\"light_emission\":15,\"rotation\":{\"angle\":22.5,\"axis\":\"y\",\"origin\":[8,6,8],\"rescale\":true},\"shade_direction_override\":\"up\",\"to\":[14,12,14]}],\"textures\":{\"0\":\"_:lamp\",\"particle\":\"#0\"}}"
+    },
+    {
+      "name": "element_preserve_clutter_strip_false_1_21_4",
+      "kind": "model",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": false,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {},
+        "texture": {
+          "my_pack:block/lamp": "_:lamp"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "texture",
+          "id": "my_pack:block/lamp",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "credit": "Made with Blockbench",
+        "texture_size": [
+          32,
+          32
+        ],
+        "groups": [
+          {
+            "name": "root",
+            "origin": [
+              8,
+              8,
+              8
+            ],
+            "children": [
+              0
+            ]
+          }
+        ],
+        "textures": {
+          "0": "my_pack:block/lamp",
+          "particle": "#0"
+        },
+        "elements": [
+          {
+            "name": "lamp_core",
+            "__comment": "glowing center cube",
+            "from": [
+              2.0,
+              0.0,
+              2.0
+            ],
+            "to": [
+              14.0,
+              12.0,
+              14.0
+            ],
+            "shade": false,
+            "shade_direction_override": "up",
+            "light_emission": 15.0,
+            "rotation": {
+              "angle": 22.5,
+              "axis": "y",
+              "origin": [
+                8.0,
+                6.0,
+                8.0
+              ],
+              "rescale": true
+            },
+            "faces": {
+              "north": {
+                "uv": [
+                  0.0,
+                  0.0,
+                  16.0,
+                  16.0
+                ],
+                "texture": "#0",
+                "cullface": "north"
+              },
+              "up": {
+                "uv": [
+                  0.0,
+                  0.0,
+                  16.0,
+                  16.0
+                ],
+                "texture": "#0",
+                "rotation": 90.0
+              }
+            }
+          }
+        ]
+      },
+      "expected": "{\"credit\":\"Made with Blockbench\",\"elements\":[{\"__comment\":\"glowing center cube\",\"faces\":{\"north\":{\"cullface\":\"north\",\"texture\":\"#0\",\"uv\":[0,0,16,16]},\"up\":{\"rotation\":90,\"texture\":\"#0\",\"uv\":[0,0,16,16]}},\"from\":[2,0,2],\"light_emission\":15,\"name\":\"lamp_core\",\"rotation\":{\"angle\":22.5,\"axis\":\"y\",\"origin\":[8,6,8],\"rescale\":true},\"shade\":false,\"to\":[14,12,14]}],\"groups\":[{\"children\":[0],\"name\":\"root\",\"origin\":[8,8,8]}],\"texture_size\":[32,32],\"textures\":{\"0\":\"_:lamp\",\"particle\":\"#0\"}}"
+    },
+    {
+      "name": "multiaxis_rotation_and_on_shelf_1_21_6",
+      "kind": "model",
+      "target_version": "1.21.6",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {},
+        "texture": {
+          "my_pack:block/ornament": "_:orn"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "texture",
+          "id": "my_pack:block/ornament",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "textures": {
+          "0": "my_pack:block/ornament"
+        },
+        "elements": [
+          {
+            "from": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "to": [
+              12.0,
+              12.0,
+              12.0
+            ],
+            "rotation": {
+              "origin": [
+                8.0,
+                8.0,
+                8.0
+              ],
+              "x": 15.0,
+              "y": -30.0,
+              "z": 45.0,
+              "rescale": false
+            },
+            "faces": {
+              "south": {
+                "texture": "#0"
+              }
+            }
+          }
+        ],
+        "display": {
+          "gui": {
+            "rotation": [
+              30.0,
+              225.0,
+              0.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              0.625,
+              0.625,
+              0.625
+            ]
+          },
+          "on_shelf": {
+            "rotation": [
+              0.0,
+              180.0,
+              0.0
+            ],
+            "translation": [
+              0.0,
+              1.5,
+              0.0
+            ],
+            "scale": [
+              0.5,
+              0.5,
+              0.5
+            ]
+          },
+          "custom_mod_slot": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "expected": "{\"display\":{\"gui\":{\"rotation\":[30,225,0],\"scale\":[0.625,0.625,0.625],\"translation\":[0,0,0]}},\"elements\":[{\"faces\":{\"south\":{\"texture\":\"#0\"}},\"from\":[4,4,4],\"rotation\":{\"origin\":[8,8,8],\"rescale\":false},\"to\":[12,12,12]}],\"textures\":{\"0\":\"_:orn\"}}"
+    },
+    {
+      "name": "multiaxis_rotation_and_on_shelf_1_21_11",
+      "kind": "model",
+      "target_version": "1.21.11",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {},
+        "texture": {
+          "my_pack:block/ornament": "_:orn"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "texture",
+          "id": "my_pack:block/ornament",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "textures": {
+          "0": "my_pack:block/ornament"
+        },
+        "elements": [
+          {
+            "from": [
+              4.0,
+              4.0,
+              4.0
+            ],
+            "to": [
+              12.0,
+              12.0,
+              12.0
+            ],
+            "rotation": {
+              "origin": [
+                8.0,
+                8.0,
+                8.0
+              ],
+              "x": 15.0,
+              "y": -30.0,
+              "z": 45.0,
+              "rescale": false
+            },
+            "faces": {
+              "south": {
+                "texture": "#0"
+              }
+            }
+          }
+        ],
+        "display": {
+          "gui": {
+            "rotation": [
+              30.0,
+              225.0,
+              0.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              0.625,
+              0.625,
+              0.625
+            ]
+          },
+          "on_shelf": {
+            "rotation": [
+              0.0,
+              180.0,
+              0.0
+            ],
+            "translation": [
+              0.0,
+              1.5,
+              0.0
+            ],
+            "scale": [
+              0.5,
+              0.5,
+              0.5
+            ]
+          },
+          "custom_mod_slot": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "expected": "{\"display\":{\"gui\":{\"rotation\":[30,225,0],\"scale\":[0.625,0.625,0.625],\"translation\":[0,0,0]},\"on_shelf\":{\"rotation\":[0,180,0],\"scale\":[0.5,0.5,0.5],\"translation\":[0,1.5,0]}},\"elements\":[{\"faces\":{\"south\":{\"texture\":\"#0\"}},\"from\":[4,4,4],\"rotation\":{\"origin\":[8,8,8],\"rescale\":false,\"x\":15,\"y\":-30,\"z\":45},\"to\":[12,12,12]}],\"textures\":{\"0\":\"_:orn\"}}"
+    },
+    {
+      "name": "texture_material_and_builtin_entity_26_1",
+      "kind": "model",
+      "target_version": "26.1",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {},
+        "texture": {
+          "my_pack:block/crystal": "_:cry",
+          "my_pack:block/frame": "_:frm"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "texture",
+          "id": "my_pack:block/crystal",
+          "path_prefix": null
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:block/frame",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "parent": "builtin/entity",
+        "gui_light": "front",
+        "ambientocclusion": false,
+        "textures": {
+          "0": {
+            "sprite": "my_pack:block/crystal",
+            "force_translucent": true,
+            "extra_mat_key": "strip_me"
+          },
+          "1": "my_pack:block/frame",
+          "particle": "#0"
+        },
+        "elements": [
+          {
+            "from": [
+              -0.0,
+              0.5,
+              0.0
+            ],
+            "to": [
+              16.0,
+              10.0,
+              16.0
+            ],
+            "faces": {
+              "north": {
+                "uv": [
+                  -0.0,
+                  0.5,
+                  10.0,
+                  16.0
+                ],
+                "texture": "#0",
+                "cullface": "north",
+                "rotation": 90.0,
+                "tintindex": 0.0
+              },
+              "east": {
+                "uv": [
+                  0.0,
+                  0.0,
+                  16.0,
+                  16.0
+                ],
+                "texture": "#1",
+                "cullface": "east",
+                "rotation": 270.0,
+                "tintindex": -1.0
+              }
+            }
+          }
+        ]
+      },
+      "expected": "{\"ambientocclusion\":false,\"elements\":[{\"faces\":{\"east\":{\"cullface\":\"east\",\"rotation\":270,\"texture\":\"#1\",\"tintindex\":-1,\"uv\":[0,0,16,16]},\"north\":{\"cullface\":\"north\",\"rotation\":90,\"texture\":\"#0\",\"tintindex\":0,\"uv\":[0,0.5,10,16]}},\"from\":[0,0.5,0],\"to\":[16,10,16]}],\"gui_light\":\"front\",\"parent\":\"builtin/entity\",\"textures\":{\"0\":{\"force_translucent\":true,\"sprite\":\"_:cry\"},\"1\":\"_:frm\",\"particle\":\"#0\"}}"
+    }
+  ]
+}

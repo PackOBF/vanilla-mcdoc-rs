@@ -1,0 +1,414 @@
+{
+  "cases": [
+    {
+      "name": "texture_meta_animation_villager_and_texture_1_21_9",
+      "kind": "texture_meta",
+      "target_version": "1.21.9",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "input": {
+        "animation": {
+          "interpolate": true,
+          "width": 16,
+          "height": 16,
+          "frametime": 2,
+          "frames": [
+            0,
+            {
+              "index": 1,
+              "time": 4,
+              "extra_frame_key": true
+            },
+            2
+          ],
+          "extra_anim_key": "drop"
+        },
+        "villager": {
+          "hat": "partial",
+          "extra_hat_key": 1
+        },
+        "texture": {
+          "blur": true,
+          "clamp": false,
+          "mipmap_strategy": "cutout",
+          "alpha_cutoff_bias": 0.250
+        },
+        "palette": {
+          "base_palette": "minecraft:gold"
+        },
+        "custom_meta": "drop"
+      },
+      "expected": "{\"animation\":{\"frames\":[0,{\"index\":1,\"time\":4},2],\"frametime\":2,\"height\":16,\"interpolate\":true,\"width\":16},\"texture\":{\"blur\":true,\"clamp\":false},\"villager\":{\"hat\":\"partial\"}}"
+    },
+    {
+      "name": "texture_meta_1_21_11_keeps_mipmap_strategy_and_alpha_cutoff_bias",
+      "kind": "texture_meta",
+      "target_version": "1.21.11",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "input": {
+        "texture": {
+          "blur": false,
+          "clamp": true,
+          "mipmap_strategy": "strict_cutout",
+          "alpha_cutoff_bias": -0.250,
+          "unknown_tex_opt": 1
+        },
+        "palette": {
+          "base_palette": "minecraft:gold"
+        }
+      },
+      "expected": "{\"texture\":{\"alpha_cutoff_bias\":-0.25,\"blur\":false,\"clamp\":true,\"mipmap_strategy\":\"strict_cutout\"}}"
+    },
+    {
+      "name": "texture_meta_gui_scaling_nine_slice_object_border",
+      "kind": "texture_meta",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "input": {
+        "gui": {
+          "scaling": {
+            "type": "nine_slice",
+            "width": 256,
+            "height": 256,
+            "border": {
+              "left": 4,
+              "top": 6,
+              "right": 4,
+              "bottom": 8,
+              "extra_border": 0
+            },
+            "stretch_inner": true,
+            "extra_scaling": "drop"
+          },
+          "extra_gui": "drop"
+        }
+      },
+      "expected": "{\"gui\":{\"scaling\":{\"border\":{\"bottom\":8,\"left\":4,\"right\":4,\"top\":6},\"height\":256,\"stretch_inner\":true,\"type\":\"nine_slice\",\"width\":256}}}"
+    },
+    {
+      "name": "texture_meta_gui_scaling_nine_slice_int_border_preserve_unknown",
+      "kind": "texture_meta",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": false,
+      "clean_numbers": true,
+      "input": {
+        "gui": {
+          "scaling": {
+            "type": "nine_slice",
+            "width": 64,
+            "height": 32,
+            "border": 4,
+            "custom_gui_hint": "keep"
+          }
+        },
+        "custom_root": "keep"
+      },
+      "expected": "{\"custom_root\":\"keep\",\"gui\":{\"scaling\":{\"border\":4,\"custom_gui_hint\":\"keep\",\"height\":32,\"type\":\"nine_slice\",\"width\":64}}}"
+    },
+    {
+      "name": "texture_meta_gui_scaling_tile",
+      "kind": "texture_meta",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "input": {
+        "gui": {
+          "scaling": {
+            "type": "tile",
+            "width": 16,
+            "height": 16,
+            "unused_tile_prop": true
+          }
+        }
+      },
+      "expected": "{\"gui\":{\"scaling\":{\"height\":16,\"type\":\"tile\",\"width\":16}}}"
+    },
+    {
+      "name": "texture_meta_gui_scaling_stretch",
+      "kind": "texture_meta",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "input": {
+        "gui": {
+          "scaling": {
+            "type": "stretch",
+            "unused_stretch_prop": 99
+          }
+        }
+      },
+      "expected": "{\"gui\":{\"scaling\":{\"type\":\"stretch\"}}}"
+    },
+    {
+      "name": "post_effect_1_21_1_legacy_targets_and_passes",
+      "kind": "post_effect",
+      "target_version": "1.21.1",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "input": {
+        "targets": [
+          "swap",
+          {
+            "name": "blur",
+            "width": 256,
+            "height": 256,
+            "extra_target_key": true
+          }
+        ],
+        "passes": [
+          {
+            "name": "minecraft:blur",
+            "intarget": "minecraft:main",
+            "outtarget": "swap",
+            "auxtargets": [
+              {
+                "name": "DiffuseSampler",
+                "id": "blur",
+                "width": 256,
+                "height": 256,
+                "bilinear": true
+              }
+            ],
+            "use_linear_filter": true,
+            "uniforms": [
+              {
+                "name": "BlurDir",
+                "type": "vec2",
+                "values": [1.00, -0.0]
+              }
+            ],
+            "extra_pass_key": "drop"
+          }
+        ]
+      },
+      "expected": "{\"passes\":[{\"auxtargets\":[{\"bilinear\":true,\"height\":256,\"id\":\"blur\",\"name\":\"DiffuseSampler\",\"width\":256}],\"intarget\":\"minecraft:main\",\"name\":\"minecraft:blur\",\"outtarget\":\"swap\",\"uniforms\":[{\"name\":\"BlurDir\",\"type\":\"vec2\",\"values\":[1,0]}],\"use_linear_filter\":true}],\"targets\":[\"swap\",{\"height\":256,\"name\":\"blur\",\"width\":256}]}"
+    },
+    {
+      "name": "post_effect_1_21_2_program_inputs_and_strips_radius_multiplier",
+      "kind": "post_effect",
+      "target_version": "1.21.2",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "shader": {
+          "my_pack:post/blur": "_:sh0"
+        },
+        "texture": {
+          "my_pack:effect/dither": "_:e0"
+        }
+      },
+      "expected_refs": [
+        { "kind": "shader", "id": "my_pack:post/blur", "path_prefix": null },
+        { "kind": "shader_target", "id": "main", "path_prefix": null },
+        { "kind": "texture", "id": "my_pack:effect/dither", "path_prefix": "effect/" },
+        { "kind": "shader_target", "id": "swap", "path_prefix": null }
+      ],
+      "input": {
+        "targets": {
+          "swap": {},
+          "fixed": {
+            "width": 128,
+            "height": 128
+          }
+        },
+        "passes": [
+          {
+            "program": "my_pack:post/blur",
+            "inputs": [
+              {
+                "target": "minecraft:main",
+                "sampler_name": "In",
+                "use_depth_buffer": false,
+                "bilinear": true
+              },
+              {
+                "location": "my_pack:dither",
+                "sampler_name": "Dither",
+                "width": 4,
+                "height": 4,
+                "bilinear": false
+              }
+            ],
+            "output": "swap",
+            "uniforms": [
+              {
+                "name": "Radius",
+                "type": "float",
+                "values": [5.00],
+                "RadiusMultiplier": 1.0
+              }
+            ]
+          }
+        ]
+      },
+      "expected": "{\"passes\":[{\"inputs\":[{\"bilinear\":true,\"sampler_name\":\"In\",\"target\":\"minecraft:main\",\"use_depth_buffer\":false},{\"bilinear\":false,\"height\":4,\"location\":\"_:e0\",\"sampler_name\":\"Dither\",\"width\":4}],\"output\":\"swap\",\"program\":\"_:sh0\",\"uniforms\":[{\"name\":\"Radius\",\"type\":\"float\",\"values\":[5]}]}],\"targets\":{\"fixed\":{\"height\":128,\"width\":128},\"swap\":{}}}"
+    },
+    {
+      "name": "post_effect_1_21_6_vertex_fragment_and_uniform_blocks",
+      "kind": "post_effect",
+      "target_version": "1.21.6",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "expected_refs": [
+        { "kind": "shader", "id": "my_pack:post/blit", "path_prefix": null },
+        { "kind": "shader", "id": "my_pack:post/tint", "path_prefix": null },
+        { "kind": "shader_target", "id": "main", "path_prefix": null },
+        { "kind": "shader_target", "id": "swap", "path_prefix": null }
+      ],
+      "input": {
+        "targets": {
+          "swap": {
+            "width": 512,
+            "height": 512,
+            "persistent": true,
+            "clear_color": [0.0, 0.0, 0.0, 1.00]
+          }
+        },
+        "passes": [
+          {
+            "vertex_shader": "my_pack:post/blit",
+            "fragment_shader": "my_pack:post/tint",
+            "inputs": [
+              {
+                "target": "minecraft:main",
+                "sampler_name": "In"
+              }
+            ],
+            "output": "swap",
+            "uniforms": {
+              "Config": [
+                { "name": "Gain", "type": "float", "value": 1.50 },
+                { "name": "Steps", "type": "int", "value": 4 },
+                { "name": "Offset", "type": "vec2", "value": [1.00, -0.0] },
+                { "name": "Tint", "type": "vec3", "value": [0.50, 1.00, 0.250] },
+                { "name": "Bounds", "type": "vec4", "value": [0.0, 0.0, 1.0, 1.0] },
+                { "name": "Grid", "type": "ivec3", "value": [1, 2, 3] },
+                {
+                  "name": "Mat",
+                  "type": "matrix4x4",
+                  "value": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "expected": "{\"passes\":[{\"fragment_shader\":\"my_pack:post/tint\",\"inputs\":[{\"sampler_name\":\"In\",\"target\":\"minecraft:main\"}],\"output\":\"swap\",\"uniforms\":{\"Config\":[{\"name\":\"Gain\",\"type\":\"float\",\"value\":1.5},{\"name\":\"Steps\",\"type\":\"int\",\"value\":4},{\"name\":\"Offset\",\"type\":\"vec2\",\"value\":[1,0]},{\"name\":\"Tint\",\"type\":\"vec3\",\"value\":[0.5,1,0.25]},{\"name\":\"Bounds\",\"type\":\"vec4\",\"value\":[0,0,1,1]},{\"name\":\"Grid\",\"type\":\"ivec3\",\"value\":[1,2,3]},{\"name\":\"Mat\",\"type\":\"matrix4x4\",\"value\":[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]}]},\"vertex_shader\":\"my_pack:post/blit\"}],\"targets\":{\"swap\":{\"clear_color\":[0,0,0,1],\"height\":512,\"persistent\":true,\"width\":512}}}"
+    },
+    {
+      "name": "shader_program_1_21_1_keeps_attributes_cull_and_blend",
+      "kind": "shader_program",
+      "target_version": "1.21.1",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "input": {
+        "vertex": "post/sobel",
+        "fragment": "post/sobel",
+        "attributes": ["Position"],
+        "cull": false,
+        "blend": {
+          "func": "add",
+          "srcrgb": "srcalpha",
+          "dstrgb": "1-srcalpha",
+          "srcalpha": "1",
+          "dstalpha": "0"
+        },
+        "defines": {
+          "flags": ["IGNORED_IN_1_21_1"]
+        },
+        "samplers": [
+          {
+            "name": "InSampler",
+            "file": "legacy_aux"
+          }
+        ],
+        "uniforms": [
+          {
+            "name": "ProjMat",
+            "type": "matrix4x4",
+            "count": 16,
+            "values": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+          }
+        ],
+        "custom_shader_note": "drop"
+      },
+      "expected": "{\"attributes\":[\"Position\"],\"blend\":{\"dstalpha\":\"0\",\"dstrgb\":\"1-srcalpha\",\"func\":\"add\",\"srcalpha\":\"1\",\"srcrgb\":\"srcalpha\"},\"cull\":false,\"fragment\":\"post/sobel\",\"samplers\":[{\"file\":\"legacy_aux\",\"name\":\"InSampler\"}],\"uniforms\":[{\"count\":16,\"name\":\"ProjMat\",\"type\":\"matrix4x4\",\"values\":[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]}],\"vertex\":\"post/sobel\"}"
+    },
+    {
+      "name": "shader_program_1_21_4_keeps_defines_strips_attributes_cull_and_blend",
+      "kind": "shader_program",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "expected_refs": [
+        { "kind": "shader", "id": "my_pack:post/blur", "path_prefix": null },
+        { "kind": "shader", "id": "my_pack:post/blur_frag", "path_prefix": null }
+      ],
+      "input": {
+        "vertex": "my_pack:post/blur",
+        "fragment": "my_pack:post/blur_frag",
+        "attributes": ["Position"],
+        "cull": false,
+        "blend": {
+          "func": "add",
+          "srcrgb": "srcalpha",
+          "dstrgb": "1-srcalpha"
+        },
+        "defines": {
+          "values": {
+            "QUALITY": "2"
+          },
+          "flags": ["FAST_BLUR"]
+        },
+        "samplers": [
+          {
+            "name": "InSampler",
+            "file": "stripped_in_1_21_4"
+          }
+        ],
+        "uniforms": [
+          {
+            "name": "Radius",
+            "type": "float",
+            "count": 1,
+            "values": [2.00]
+          }
+        ]
+      },
+      "expected": "{\"defines\":{\"flags\":[\"FAST_BLUR\"],\"values\":{\"QUALITY\":\"2\"}},\"fragment\":\"my_pack:post/blur_frag\",\"samplers\":[{\"name\":\"InSampler\"}],\"uniforms\":[{\"count\":1,\"name\":\"Radius\",\"type\":\"float\",\"values\":[2]}],\"vertex\":\"my_pack:post/blur\"}"
+    },
+    {
+      "name": "shader_program_1_21_5_strips_blend",
+      "kind": "shader_program",
+      "target_version": "1.21.5",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "input": {
+        "vertex": "my_pack:post/blur",
+        "fragment": "my_pack:post/blur_frag",
+        "blend": {
+          "func": "add",
+          "srcrgb": "srcalpha",
+          "dstrgb": "1-srcalpha"
+        },
+        "defines": {
+          "flags": ["FAST_BLUR"]
+        },
+        "samplers": [
+          { "name": "InSampler" }
+        ],
+        "uniforms": [
+          {
+            "name": "Radius",
+            "type": "float",
+            "count": 1,
+            "values": [3.50]
+          }
+        ]
+      },
+      "expected": "{\"defines\":{\"flags\":[\"FAST_BLUR\"]},\"fragment\":\"my_pack:post/blur_frag\",\"samplers\":[{\"name\":\"InSampler\"}],\"uniforms\":[{\"count\":1,\"name\":\"Radius\",\"type\":\"float\",\"values\":[3.5]}],\"vertex\":\"my_pack:post/blur\"}"
+    }
+  ]
+}

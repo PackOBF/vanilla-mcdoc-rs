@@ -1,0 +1,280 @@
+{
+  "cases": [
+    {
+      "name": "equipment_1_21_4_base_layers_and_strips_future",
+      "kind": "equipment",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "texture": {
+          "my_pack:entity/equipment/humanoid/ruby": "_:h0",
+          "my_pack:entity/equipment/wings/ruby": "_:w0"
+        }
+      },
+      "expected_refs": [
+        { "kind": "texture", "id": "my_pack:entity/equipment/humanoid/ruby", "path_prefix": "entity/equipment/humanoid/" },
+        { "kind": "texture", "id": "my_pack:entity/equipment/humanoid_leggings/ruby", "path_prefix": "entity/equipment/humanoid_leggings/" },
+        { "kind": "texture", "id": "my_pack:entity/equipment/wings/ruby", "path_prefix": "entity/equipment/wings/" },
+        { "kind": "texture", "id": "my_pack:entity/equipment/horse_body/ruby", "path_prefix": "entity/equipment/horse_body/" },
+        { "kind": "texture", "id": "my_pack:entity/equipment/llama_body/ruby", "path_prefix": "entity/equipment/llama_body/" },
+        { "kind": "texture", "id": "my_pack:entity/equipment/wolf_body/ruby", "path_prefix": "entity/equipment/wolf_body/" },
+        { "kind": "texture", "id": "entity/equipment/pig_saddle/saddle", "path_prefix": "entity/equipment/pig_saddle/" },
+        { "kind": "texture", "id": "entity/equipment/strider_saddle/saddle", "path_prefix": "entity/equipment/strider_saddle/" },
+        { "kind": "texture", "id": "entity/equipment/camel_saddle/saddle", "path_prefix": "entity/equipment/camel_saddle/" },
+        { "kind": "texture", "id": "entity/equipment/horse_saddle/saddle", "path_prefix": "entity/equipment/horse_saddle/" },
+        { "kind": "texture", "id": "entity/equipment/donkey_saddle/saddle", "path_prefix": "entity/equipment/donkey_saddle/" },
+        { "kind": "texture", "id": "entity/equipment/mule_saddle/saddle", "path_prefix": "entity/equipment/mule_saddle/" },
+        { "kind": "texture", "id": "entity/equipment/zombie_horse_saddle/saddle", "path_prefix": "entity/equipment/zombie_horse_saddle/" },
+        { "kind": "texture", "id": "entity/equipment/skeleton_horse_saddle/saddle", "path_prefix": "entity/equipment/skeleton_horse_saddle/" }
+      ],
+      "input": {
+        "custom_equip_note": "drop_me",
+        "layers": {
+          "humanoid": [
+            {
+              "texture": "my_pack:ruby",
+              "dyeable": {
+                "color_when_undyed": -6265536
+              },
+              "extra_layer_key": true
+            }
+          ],
+          "humanoid_leggings": [
+            {
+              "texture": "my_pack:ruby",
+              "dyeable": {
+                "color_when_undyed": [1.00, 0.50, -0.0]
+              }
+            }
+          ],
+          "wings": [
+            {
+              "texture": "my_pack:ruby",
+              "use_player_texture": true
+            }
+          ],
+          "horse_body": [{ "texture": "my_pack:ruby" }],
+          "llama_body": [{ "texture": "my_pack:ruby" }],
+          "wolf_body": [{ "texture": "my_pack:ruby" }],
+          "pig_saddle": [{ "texture": "minecraft:saddle" }],
+          "strider_saddle": [{ "texture": "minecraft:saddle" }],
+          "camel_saddle": [{ "texture": "minecraft:saddle" }],
+          "horse_saddle": [{ "texture": "minecraft:saddle" }],
+          "donkey_saddle": [{ "texture": "minecraft:saddle" }],
+          "mule_saddle": [{ "texture": "minecraft:saddle" }],
+          "zombie_horse_saddle": [{ "texture": "minecraft:saddle" }],
+          "skeleton_horse_saddle": [{ "texture": "minecraft:saddle" }],
+          "happy_ghast_body": [{ "texture": "my_pack:ghast" }],
+          "nautilus_saddle": [{ "texture": "my_pack:naut" }],
+          "nautilus_body": [{ "texture": "my_pack:naut" }],
+          "camel_husk_saddle": [{ "texture": "my_pack:husk" }],
+          "humanoid_baby": [{ "texture": "my_pack:baby" }]
+        },
+        "trim_overrides": [
+          {
+            "when": { "pattern": "minecraft:coast", "material": "minecraft:gold" },
+            "palette": "minecraft:gold"
+          }
+        ]
+      },
+      "expected": "{\"layers\":{\"camel_saddle\":[{\"texture\":\"minecraft:saddle\"}],\"donkey_saddle\":[{\"texture\":\"minecraft:saddle\"}],\"horse_body\":[{\"texture\":\"my_pack:ruby\"}],\"horse_saddle\":[{\"texture\":\"minecraft:saddle\"}],\"humanoid\":[{\"dyeable\":{\"color_when_undyed\":-6265536},\"texture\":\"_:h0\"}],\"humanoid_leggings\":[{\"dyeable\":{\"color_when_undyed\":[1,0.5,0]},\"texture\":\"my_pack:ruby\"}],\"llama_body\":[{\"texture\":\"my_pack:ruby\"}],\"mule_saddle\":[{\"texture\":\"minecraft:saddle\"}],\"pig_saddle\":[{\"texture\":\"minecraft:saddle\"}],\"skeleton_horse_saddle\":[{\"texture\":\"minecraft:saddle\"}],\"strider_saddle\":[{\"texture\":\"minecraft:saddle\"}],\"wings\":[{\"texture\":\"_:w0\",\"use_player_texture\":true}],\"wolf_body\":[{\"texture\":\"my_pack:ruby\"}],\"zombie_horse_saddle\":[{\"texture\":\"minecraft:saddle\"}]}}"
+    },
+    {
+      "name": "equipment_1_21_6_keeps_happy_ghast_strips_1_21_11_and_26",
+      "kind": "equipment",
+      "target_version": "1.21.6",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "expected_refs": [
+        { "kind": "texture", "id": "my_pack:entity/equipment/happy_ghast_body/harness", "path_prefix": "entity/equipment/happy_ghast_body/" }
+      ],
+      "input": {
+        "layers": {
+          "happy_ghast_body": [{ "texture": "my_pack:harness" }],
+          "nautilus_saddle": [{ "texture": "my_pack:naut" }],
+          "nautilus_body": [{ "texture": "my_pack:naut" }],
+          "camel_husk_saddle": [{ "texture": "my_pack:husk" }],
+          "humanoid_baby": [{ "texture": "my_pack:baby" }]
+        },
+        "trim_overrides": []
+      },
+      "expected": "{\"layers\":{\"happy_ghast_body\":[{\"texture\":\"my_pack:harness\"}]}}"
+    },
+    {
+      "name": "equipment_1_21_11_keeps_nautilus_and_camel_husk_strips_26",
+      "kind": "equipment",
+      "target_version": "1.21.11",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "expected_refs": [
+        { "kind": "texture", "id": "my_pack:entity/equipment/happy_ghast_body/harness", "path_prefix": "entity/equipment/happy_ghast_body/" },
+        { "kind": "texture", "id": "my_pack:entity/equipment/nautilus_saddle/shell", "path_prefix": "entity/equipment/nautilus_saddle/" },
+        { "kind": "texture", "id": "my_pack:entity/equipment/nautilus_body/shell", "path_prefix": "entity/equipment/nautilus_body/" },
+        { "kind": "texture", "id": "my_pack:entity/equipment/camel_husk_saddle/sand", "path_prefix": "entity/equipment/camel_husk_saddle/" }
+      ],
+      "input": {
+        "layers": {
+          "happy_ghast_body": [{ "texture": "my_pack:harness" }],
+          "nautilus_saddle": [{ "texture": "my_pack:shell" }],
+          "nautilus_body": [{ "texture": "my_pack:shell" }],
+          "camel_husk_saddle": [{ "texture": "my_pack:sand" }],
+          "humanoid_baby": [{ "texture": "my_pack:baby" }]
+        },
+        "trim_overrides": []
+      },
+      "expected": "{\"layers\":{\"camel_husk_saddle\":[{\"texture\":\"my_pack:sand\"}],\"happy_ghast_body\":[{\"texture\":\"my_pack:harness\"}],\"nautilus_body\":[{\"texture\":\"my_pack:shell\"}],\"nautilus_saddle\":[{\"texture\":\"my_pack:shell\"}]}}"
+    },
+    {
+      "name": "equipment_26_1_keeps_humanoid_baby_strips_trim_overrides",
+      "kind": "equipment",
+      "target_version": "26.1",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "expected_refs": [
+        { "kind": "texture", "id": "my_pack:entity/equipment/humanoid_baby/ruby", "path_prefix": "entity/equipment/humanoid_baby/" }
+      ],
+      "input": {
+        "layers": {
+          "humanoid_baby": [{ "texture": "my_pack:ruby" }]
+        },
+        "trim_overrides": [
+          {
+            "when": { "pattern": "minecraft:coast" },
+            "palette": "minecraft:gold"
+          }
+        ]
+      },
+      "expected": "{\"layers\":{\"humanoid_baby\":[{\"texture\":\"my_pack:ruby\"}]}}"
+    },
+    {
+      "name": "equipment_26_3_keeps_trim_overrides_and_all_layers",
+      "kind": "equipment",
+      "target_version": "26.3",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "expected_refs": [
+        { "kind": "texture", "id": "my_pack:entity/equipment/humanoid_baby/ruby", "path_prefix": "entity/equipment/humanoid_baby/" },
+        { "kind": "trim_pattern", "id": "coast", "path_prefix": null },
+        { "kind": "trim_material", "id": "gold", "path_prefix": null },
+        { "kind": "texture", "id": "my_pack:palettes/gold_override", "path_prefix": "palettes/" }
+      ],
+      "input": {
+        "layers": {
+          "humanoid_baby": [{ "texture": "my_pack:ruby" }]
+        },
+        "trim_overrides": [
+          {
+            "when": {
+              "pattern": "minecraft:coast",
+              "material": "minecraft:gold",
+              "unknown_when_key": 1
+            },
+            "texture": "my_pack:trims/custom_coast",
+            "palette": "my_pack:gold_override",
+            "unknown_override_key": "drop"
+          }
+        ]
+      },
+      "expected": "{\"layers\":{\"humanoid_baby\":[{\"texture\":\"my_pack:ruby\"}]},\"trim_overrides\":[{\"palette\":\"my_pack:gold_override\",\"texture\":\"my_pack:trims/custom_coast\",\"when\":{\"material\":\"minecraft:gold\",\"pattern\":\"minecraft:coast\"}}]}"
+    },
+    {
+      "name": "equipment_preserve_unknown_fields",
+      "kind": "equipment",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": false,
+      "clean_numbers": true,
+      "input": {
+        "custom_root": "keep",
+        "layers": {
+          "humanoid": [
+            {
+              "texture": "my_pack:ruby",
+              "custom_layer_meta": 42
+            }
+          ],
+          "custom_layer_group": []
+        }
+      },
+      "expected": "{\"custom_root\":\"keep\",\"layers\":{\"custom_layer_group\":[],\"humanoid\":[{\"custom_layer_meta\":42,\"texture\":\"my_pack:ruby\"}]}}"
+    },
+    {
+      "name": "particle_strip_unknown_and_remap_textures",
+      "kind": "particle",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "texture": {
+          "my_pack:particle/spark_0": "_:p0"
+        }
+      },
+      "expected_refs": [
+        { "kind": "texture", "id": "my_pack:particle/spark_0", "path_prefix": "particle/" },
+        { "kind": "texture", "id": "particle/flame", "path_prefix": "particle/" }
+      ],
+      "input": {
+        "editor": "Blockbench",
+        "textures": [
+          "my_pack:spark_0",
+          "minecraft:flame"
+        ]
+      },
+      "expected": "{\"textures\":[\"_:p0\",\"minecraft:flame\"]}"
+    },
+    {
+      "name": "particle_preserve_unknown_fields",
+      "kind": "particle",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": false,
+      "clean_numbers": true,
+      "input": {
+        "editor": "keep_me",
+        "textures": [
+          "my_pack:spark_0"
+        ]
+      },
+      "expected": "{\"editor\":\"keep_me\",\"textures\":[\"my_pack:spark_0\"]}"
+    },
+    {
+      "name": "waypoint_style_strip_unknown_and_remap",
+      "kind": "waypoint_style",
+      "target_version": "1.21.6",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "texture": {
+          "my_pack:gui/sprites/hud/locator_bar_dot/pin_0": "_:wp0"
+        }
+      },
+      "expected_refs": [
+        { "kind": "texture", "id": "my_pack:gui/sprites/hud/locator_bar_dot/pin_0", "path_prefix": "gui/sprites/hud/locator_bar_dot/" },
+        { "kind": "texture", "id": "gui/sprites/hud/locator_bar_dot/default_0", "path_prefix": "gui/sprites/hud/locator_bar_dot/" }
+      ],
+      "input": {
+        "near_distance": 128.0,
+        "far_distance": 3.32e2,
+        "sprites": [
+          "my_pack:pin_0",
+          "minecraft:default_0"
+        ],
+        "custom_tag": true
+      },
+      "expected": "{\"far_distance\":332,\"near_distance\":128,\"sprites\":[\"_:wp0\",\"minecraft:default_0\"]}"
+    },
+    {
+      "name": "waypoint_style_preserve_unknown_fields",
+      "kind": "waypoint_style",
+      "target_version": "1.21.6",
+      "strip_unknown_fields": false,
+      "clean_numbers": true,
+      "input": {
+        "near_distance": 64.0,
+        "far_distance": 256.0,
+        "sprites": ["my_pack:pin_0"],
+        "custom_tag": "preserved"
+      },
+      "expected": "{\"custom_tag\":\"preserved\",\"far_distance\":256,\"near_distance\":64,\"sprites\":[\"my_pack:pin_0\"]}"
+    }
+  ]
+}

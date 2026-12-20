@@ -1,0 +1,454 @@
+{
+  "cases": [
+    {
+      "name": "variants_weighted_and_single_1_21_9",
+      "kind": "blockstate",
+      "target_version": "1.21.9",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:block/pillar": "_:b0",
+          "my_pack:block/pillar_alt1": "_:b1",
+          "my_pack:block/pillar_alt2": "_:b2"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:block/pillar",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:block/pillar_alt1",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:block/pillar_alt2",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "custom_root": "ignored_by_vanilla",
+        "variants": {
+          "facing=north": {
+            "model": "my_pack:block/pillar",
+            "x": 90.0,
+            "y": 180.0,
+            "z": 270.0,
+            "uvlock": true,
+            "custom_var": 123
+          },
+          "facing=south": [
+            {
+              "model": "my_pack:block/pillar_alt1",
+              "x": 0.0,
+              "y": 90.0,
+              "z": 180.0,
+              "weight": 1.0,
+              "custom_entry": true
+            },
+            {
+              "model": "my_pack:block/pillar_alt2",
+              "weight": 3.0,
+              "uvlock": false
+            }
+          ]
+        }
+      },
+      "expected": "{\"variants\":{\"facing=north\":{\"model\":\"_:b0\",\"uvlock\":true,\"x\":90,\"y\":180},\"facing=south\":[{\"model\":\"_:b1\",\"weight\":1,\"x\":0,\"y\":90},{\"model\":\"_:b2\",\"uvlock\":false,\"weight\":3}]}}"
+    },
+    {
+      "name": "variants_weighted_and_single_1_21_11",
+      "kind": "blockstate",
+      "target_version": "1.21.11",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:block/pillar": "_:b0",
+          "my_pack:block/pillar_alt1": "_:b1",
+          "my_pack:block/pillar_alt2": "_:b2"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:block/pillar",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:block/pillar_alt1",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:block/pillar_alt2",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "custom_root": "ignored_by_vanilla",
+        "variants": {
+          "facing=north": {
+            "model": "my_pack:block/pillar",
+            "x": 90.0,
+            "y": 180.0,
+            "z": 270.0,
+            "uvlock": true,
+            "custom_var": 123
+          },
+          "facing=south": [
+            {
+              "model": "my_pack:block/pillar_alt1",
+              "x": 0.0,
+              "y": 90.0,
+              "z": 180.0,
+              "weight": 1.0,
+              "custom_entry": true
+            },
+            {
+              "model": "my_pack:block/pillar_alt2",
+              "weight": 3.0,
+              "uvlock": false
+            }
+          ]
+        }
+      },
+      "expected": "{\"variants\":{\"facing=north\":{\"model\":\"_:b0\",\"uvlock\":true,\"x\":90,\"y\":180,\"z\":270},\"facing=south\":[{\"model\":\"_:b1\",\"weight\":1,\"x\":0,\"y\":90,\"z\":180},{\"model\":\"_:b2\",\"uvlock\":false,\"weight\":3}]}}"
+    },
+    {
+      "name": "variants_preserve_unknown_strip_false_1_21_9",
+      "kind": "blockstate",
+      "target_version": "1.21.9",
+      "strip_unknown_fields": false,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:block/pillar": "_:b0",
+          "my_pack:block/pillar_alt1": "_:b1",
+          "my_pack:block/pillar_alt2": "_:b2"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:block/pillar",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:block/pillar_alt1",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:block/pillar_alt2",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "custom_root": "ignored_by_vanilla",
+        "variants": {
+          "facing=north": {
+            "model": "my_pack:block/pillar",
+            "x": 90.0,
+            "y": 180.0,
+            "z": 270.0,
+            "uvlock": true,
+            "custom_var": 123
+          },
+          "facing=south": [
+            {
+              "model": "my_pack:block/pillar_alt1",
+              "x": 0.0,
+              "y": 90.0,
+              "z": 180.0,
+              "weight": 1.0,
+              "custom_entry": true
+            },
+            {
+              "model": "my_pack:block/pillar_alt2",
+              "weight": 3.0,
+              "uvlock": false
+            }
+          ]
+        }
+      },
+      "expected": "{\"custom_root\":\"ignored_by_vanilla\",\"variants\":{\"facing=north\":{\"custom_var\":123,\"model\":\"_:b0\",\"uvlock\":true,\"x\":90,\"y\":180},\"facing=south\":[{\"custom_entry\":true,\"model\":\"_:b1\",\"weight\":1,\"x\":0,\"y\":90},{\"model\":\"_:b2\",\"uvlock\":false,\"weight\":3}]}}"
+    },
+    {
+      "name": "multipart_nested_and_or_1_21_9",
+      "kind": "blockstate",
+      "target_version": "1.21.9",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:block/pipe_straight": "_:p0",
+          "my_pack:block/pipe_cap_a": "_:p1",
+          "my_pack:block/pipe_cap_b": "_:p2"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:block/pipe_straight",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:block/pipe_cap_a",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:block/pipe_cap_b",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "custom_meta": "strip_me",
+        "multipart": [
+          {
+            "when": {
+              "OR": [
+                {
+                  "AND": [
+                    {
+                      "facing": "north|south",
+                      "powered": "true"
+                    },
+                    {
+                      "waterlogged": "false"
+                    }
+                  ]
+                },
+                {
+                  "facing": "east|west",
+                  "lit": "true|false"
+                }
+              ]
+            },
+            "apply": {
+              "model": "my_pack:block/pipe_straight",
+              "x": 90.0,
+              "z": 90.0,
+              "uvlock": true,
+              "extra_apply": 1
+            }
+          },
+          {
+            "when": {
+              "up": "true"
+            },
+            "apply": [
+              {
+                "model": "my_pack:block/pipe_cap_a",
+                "y": 180.0,
+                "z": 270.0,
+                "weight": 2.0
+              },
+              {
+                "model": "my_pack:block/pipe_cap_b",
+                "weight": 1.0
+              }
+            ]
+          }
+        ]
+      },
+      "expected": "{\"multipart\":[{\"apply\":{\"model\":\"_:p0\",\"uvlock\":true,\"x\":90},\"when\":{\"OR\":[{\"AND\":[{\"facing\":\"north|south\",\"powered\":\"true\"},{\"waterlogged\":\"false\"}]},{\"facing\":\"east|west\",\"lit\":\"true|false\"}]}},{\"apply\":[{\"model\":\"_:p1\",\"weight\":2,\"y\":180},{\"model\":\"_:p2\",\"weight\":1}],\"when\":{\"up\":\"true\"}}]}"
+    },
+    {
+      "name": "multipart_nested_and_or_1_21_11",
+      "kind": "blockstate",
+      "target_version": "1.21.11",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:block/pipe_straight": "_:p0",
+          "my_pack:block/pipe_cap_a": "_:p1",
+          "my_pack:block/pipe_cap_b": "_:p2"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:block/pipe_straight",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:block/pipe_cap_a",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:block/pipe_cap_b",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "custom_meta": "strip_me",
+        "multipart": [
+          {
+            "when": {
+              "OR": [
+                {
+                  "AND": [
+                    {
+                      "facing": "north|south",
+                      "powered": "true"
+                    },
+                    {
+                      "waterlogged": "false"
+                    }
+                  ]
+                },
+                {
+                  "facing": "east|west",
+                  "lit": "true|false"
+                }
+              ]
+            },
+            "apply": {
+              "model": "my_pack:block/pipe_straight",
+              "x": 90.0,
+              "z": 90.0,
+              "uvlock": true,
+              "extra_apply": 1
+            }
+          },
+          {
+            "when": {
+              "up": "true"
+            },
+            "apply": [
+              {
+                "model": "my_pack:block/pipe_cap_a",
+                "y": 180.0,
+                "z": 270.0,
+                "weight": 2.0
+              },
+              {
+                "model": "my_pack:block/pipe_cap_b",
+                "weight": 1.0
+              }
+            ]
+          }
+        ]
+      },
+      "expected": "{\"multipart\":[{\"apply\":{\"model\":\"_:p0\",\"uvlock\":true,\"x\":90,\"z\":90},\"when\":{\"OR\":[{\"AND\":[{\"facing\":\"north|south\",\"powered\":\"true\"},{\"waterlogged\":\"false\"}]},{\"facing\":\"east|west\",\"lit\":\"true|false\"}]}},{\"apply\":[{\"model\":\"_:p1\",\"weight\":2,\"y\":180,\"z\":270},{\"model\":\"_:p2\",\"weight\":1}],\"when\":{\"up\":\"true\"}}]}"
+    },
+    {
+      "name": "multipart_no_version_preserve_floats",
+      "kind": "blockstate",
+      "target_version": null,
+      "strip_unknown_fields": true,
+      "clean_numbers": false,
+      "remaps": {
+        "model": {
+          "my_pack:block/pipe_straight": "_:p0",
+          "my_pack:block/pipe_cap_a": "_:p1",
+          "my_pack:block/pipe_cap_b": "_:p2"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:block/pipe_straight",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:block/pipe_cap_a",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:block/pipe_cap_b",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "custom_meta": "strip_me",
+        "multipart": [
+          {
+            "when": {
+              "OR": [
+                {
+                  "AND": [
+                    {
+                      "facing": "north|south",
+                      "powered": "true"
+                    },
+                    {
+                      "waterlogged": "false"
+                    }
+                  ]
+                },
+                {
+                  "facing": "east|west",
+                  "lit": "true|false"
+                }
+              ]
+            },
+            "apply": {
+              "model": "my_pack:block/pipe_straight",
+              "x": 90.0,
+              "z": 90.0,
+              "uvlock": true,
+              "extra_apply": 1
+            }
+          },
+          {
+            "when": {
+              "up": "true"
+            },
+            "apply": [
+              {
+                "model": "my_pack:block/pipe_cap_a",
+                "y": 180.0,
+                "z": 270.0,
+                "weight": 2.0
+              },
+              {
+                "model": "my_pack:block/pipe_cap_b",
+                "weight": 1.0
+              }
+            ]
+          }
+        ]
+      },
+      "expected": "{\"multipart\":[{\"apply\":{\"model\":\"_:p0\",\"uvlock\":true,\"x\":90.0,\"z\":90.0},\"when\":{\"OR\":[{\"AND\":[{\"facing\":\"north|south\",\"powered\":\"true\"},{\"waterlogged\":\"false\"}]},{\"facing\":\"east|west\",\"lit\":\"true|false\"}]}},{\"apply\":[{\"model\":\"_:p1\",\"weight\":2.0,\"y\":180.0,\"z\":270.0},{\"model\":\"_:p2\",\"weight\":1.0}],\"when\":{\"up\":\"true\"}}]}"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "cases": [
+    {
+      "name": "font_all_modern_providers_and_remapping",
+      "kind": "font",
+      "target_version": "1.21.6",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "font_texture": {
+          "my_pack:font/icons": "_:t0.png"
+        },
+        "font": {
+          "my_pack:custom_icons": "_:f0"
+        }
+      },
+      "expected_refs": [
+        { "kind": "font_texture", "id": "my_pack:font/icons", "path_prefix": null },
+        { "kind": "font", "id": "my_pack:custom_icons", "path_prefix": null }
+      ],
+      "input": {
+        "_root_comment": "stripped",
+        "providers": [
+          {
+            "type": "bitmap",
+            "file": "my_pack:font/icons.png",
+            "height": 8,
+            "ascent": 7,
+            "chars": ["\uE000\uE001"],
+            "filter": {
+              "uniform": false,
+              "jp": true,
+              "custom_opt": true
+            },
+            "_provider_comment": "stripped"
+          },
+          {
+            "type": "ttf",
+            "file": "my_pack:font/title.ttf",
+            "size": 11.00,
+            "oversample": 2.0,
+            "shift": [-0.0, 1.50],
+            "skip": "abc"
+          },
+          {
+            "type": "ttf",
+            "file": "my_pack:font/body.ttf",
+            "skip": ["x", "y"]
+          },
+          {
+            "type": "space",
+            "advances": {
+              " ": 4.00,
+              "\u200C": -0.0,
+              "\u200B": 1e1,
+              "\u00A0": 0.50
+            }
+          },
+          {
+            "type": "unihex",
+            "hex_file": "my_pack:font/unifont.zip"
+          },
+          {
+            "type": "reference",
+            "id": "my_pack:custom_icons"
+          },
+          {
+            "type": "legacy_unicode",
+            "sizes": "minecraft:font/glyph_sizes.bin",
+            "template": "minecraft:font/unicode_page_%s.png"
+          }
+        ]
+      },
+      "expected": "{\"providers\":[{\"ascent\":7,\"chars\":[\"\uE000\uE001\"],\"file\":\"_:t0.png\",\"filter\":{\"jp\":true,\"uniform\":false},\"height\":8,\"type\":\"bitmap\"},{\"file\":\"my_pack:font/title.ttf\",\"oversample\":2,\"shift\":[0,1.5],\"size\":11,\"skip\":\"abc\",\"type\":\"ttf\"},{\"file\":\"my_pack:font/body.ttf\",\"skip\":[\"x\",\"y\"],\"type\":\"ttf\"},{\"advances\":{\" \":4,\"\u00A0\":0.5,\"\u200B\":10,\"\u200C\":0},\"type\":\"space\"},{\"hex_file\":\"my_pack:font/unifont.zip\",\"type\":\"unihex\"},{\"id\":\"_:f0\",\"type\":\"reference\"}]}"
+    },
+    {
+      "name": "font_legacy_1_19_keeps_legacy_unicode_strips_unihex_and_reference",
+      "kind": "font",
+      "target_version": "1.19",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "expected_refs": [],
+      "input": {
+        "providers": [
+          {
+            "type": "legacy_unicode",
+            "sizes": "minecraft:font/glyph_sizes.bin",
+            "template": "minecraft:font/unicode_page_%s.png",
+            "unused_legacy_key": 123
+          },
+          {
+            "type": "space",
+            "advances": {
+              " ": 4.0
+            }
+          },
+          {
+            "type": "unihex",
+            "hex_file": "minecraft:font/unifont.zip",
+            "size_overrides": []
+          },
+          {
+            "type": "reference",
+            "id": "minecraft:include/default"
+          }
+        ]
+      },
+      "expected": "{\"providers\":[{\"sizes\":\"minecraft:font/glyph_sizes.bin\",\"template\":\"minecraft:font/unicode_page_%s.png\",\"type\":\"legacy_unicode\"},{\"advances\":{\" \":4},\"type\":\"space\"}]}"
+    },
+    {
+      "name": "font_unihex_1_21_5_with_size_overrides",
+      "kind": "font",
+      "target_version": "1.21.5",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "input": {
+        "providers": [
+          {
+            "type": "unihex",
+            "hex_file": "my_pack:font/cjk.zip",
+            "size_overrides": [
+              {
+                "from": "A",
+                "to": "Z",
+                "left": 0,
+                "right": 7,
+                "extra_override_key": true
+              }
+            ]
+          },
+          {
+            "type": "legacy_unicode",
+            "sizes": "minecraft:font/glyph_sizes.bin",
+            "template": "minecraft:font/unicode_page_%s.png"
+          }
+        ]
+      },
+      "expected": "{\"providers\":[{\"hex_file\":\"my_pack:font/cjk.zip\",\"size_overrides\":[{\"from\":\"A\",\"left\":0,\"right\":7,\"to\":\"Z\"}],\"type\":\"unihex\"}]}"
+    },
+    {
+      "name": "font_preserve_unknown_fields_and_filter_options",
+      "kind": "font",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": false,
+      "clean_numbers": true,
+      "input": {
+        "_meta": "keep_me",
+        "providers": [
+          {
+            "type": "bitmap",
+            "file": "my_pack:font/ui.png",
+            "ascent": 8,
+            "chars": ["a"],
+            "filter": {
+              "uniform": true,
+              "jp": false,
+              "custom_filter_flag": true
+            },
+            "author": "pack_dev"
+          }
+        ]
+      },
+      "expected": "{\"_meta\":\"keep_me\",\"providers\":[{\"ascent\":8,\"author\":\"pack_dev\",\"chars\":[\"a\"],\"file\":\"my_pack:font/ui.png\",\"filter\":{\"custom_filter_flag\":true,\"jp\":false,\"uniform\":true},\"type\":\"bitmap\"}]}"
+    },
+    {
+      "name": "font_no_clean_numbers",
+      "kind": "font",
+      "target_version": null,
+      "strip_unknown_fields": true,
+      "clean_numbers": false,
+      "input": {
+        "providers": [
+          {
+            "type": "space",
+            "advances": {
+              " ": 4.0
+            }
+          },
+          {
+            "type": "ttf",
+            "file": "my_pack:font/ui.ttf",
+            "size": 12.0,
+            "shift": [0.5, 2.0]
+          }
+        ]
+      },
+      "expected": "{\"providers\":[{\"advances\":{\" \":4.0},\"type\":\"space\"},{\"file\":\"my_pack:font/ui.ttf\",\"shift\":[0.5,2.0],\"size\":12.0,\"type\":\"ttf\"}]}"
+    },
+    {
+      "name": "sounds_shorthand_and_all_dispatch_types_with_remaps",
+      "kind": "sounds",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "sound": {
+          "my_pack:sfx/click": "_:s0",
+          "my_pack:sfx/implicit_file": "_:s1",
+          "my_pack:sfx/explicit_file": "_:s2",
+          "my_pack:sfx/ns_file": "_:s3",
+          "my_pack:sfx.event_ref": "MUST_NOT_REMAP_EVENT"
+        }
+      },
+      "expected_refs": [
+        { "kind": "sound", "id": "my_pack:sfx/click", "path_prefix": null },
+        { "kind": "sound", "id": "my_pack:sfx/implicit_file", "path_prefix": null },
+        { "kind": "sound", "id": "my_pack:sfx/explicit_file", "path_prefix": null },
+        { "kind": "sound", "id": "my_pack:sfx/ns_file", "path_prefix": null },
+        { "kind": "sound_event", "id": "my_pack:sfx.event_ref", "path_prefix": null },
+        { "kind": "sound_event", "id": "entity.pig.ambient", "path_prefix": null }
+      ],
+      "input": {
+        "ui.custom.click": {
+          "sounds": [
+            "my_pack:sfx/click",
+            {
+              "name": "my_pack:sfx/implicit_file"
+            },
+            {
+              "type": "file",
+              "name": "my_pack:sfx/explicit_file"
+            },
+            {
+              "type": "minecraft:file",
+              "name": "my_pack:sfx/ns_file"
+            },
+            {
+              "type": "event",
+              "name": "my_pack:sfx.event_ref"
+            },
+            {
+              "type": "minecraft:event",
+              "name": "minecraft:entity.pig.ambient"
+            }
+          ]
+        }
+      },
+      "expected": "{\"ui.custom.click\":{\"sounds\":[\"_:s0\",{\"name\":\"_:s1\"},{\"name\":\"_:s2\",\"type\":\"file\"},{\"name\":\"_:s3\",\"type\":\"minecraft:file\"},{\"name\":\"my_pack:sfx.event_ref\",\"type\":\"event\"},{\"name\":\"minecraft:entity.pig.ambient\",\"type\":\"minecraft:event\"}]}}"
+    },
+    {
+      "name": "sounds_all_optional_fields_and_messy_floats",
+      "kind": "sounds",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "input": {
+        "block.custom.bell": {
+          "replace": true,
+          "subtitle": "subtitles.my_pack.bell",
+          "category": "stripped_legacy_key",
+          "sounds": [
+            {
+              "name": "my_pack:block/bell_1",
+              "volume": 1.00,
+              "pitch": 0.50,
+              "weight": 3,
+              "stream": true,
+              "preload": false,
+              "attenuation_distance": 16,
+              "editor_note": "stripped"
+            },
+            {
+              "name": "my_pack:block/bell_2",
+              "volume": -0.0,
+              "pitch": 1.250
+            }
+          ]
+        }
+      },
+      "expected": "{\"block.custom.bell\":{\"replace\":true,\"sounds\":[{\"attenuation_distance\":16,\"name\":\"my_pack:block/bell_1\",\"pitch\":0.5,\"preload\":false,\"stream\":true,\"volume\":1,\"weight\":3},{\"name\":\"my_pack:block/bell_2\",\"pitch\":1.25,\"volume\":0}],\"subtitle\":\"subtitles.my_pack.bell\"}}"
+    },
+    {
+      "name": "sounds_preserve_unknown_fields",
+      "kind": "sounds",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": false,
+      "clean_numbers": true,
+      "input": {
+        "block.custom.chime": {
+          "category": "kept_custom_key",
+          "sounds": [
+            {
+              "name": "my_pack:block/chime",
+              "volume": 1.0,
+              "editor_note": "kept"
+            }
+          ]
+        }
+      },
+      "expected": "{\"block.custom.chime\":{\"category\":\"kept_custom_key\",\"sounds\":[{\"editor_note\":\"kept\",\"name\":\"my_pack:block/chime\",\"volume\":1}]}}"
+    }
+  ]
+}

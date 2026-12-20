@@ -1,0 +1,2259 @@
+{
+  "cases": [
+    {
+      "name": "model_all_8_tints_and_flags_1_21_4",
+      "kind": "item",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/tinted_orb": "_:m_orb"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:item/tinted_orb",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "hand_animation_on_swap": false,
+        "oversized_in_gui": true,
+        "swap_animation_scale": 1.5,
+        "unknown_top_flag": "strip_me",
+        "model": {
+          "type": "minecraft:model",
+          "model": "my_pack:item/tinted_orb",
+          "unknown_model_field": 99,
+          "transformation": {
+            "translation": [
+              0.0,
+              0.25,
+              -0.0
+            ],
+            "left_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "right_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": -1.0,
+              "extra_tint": 1
+            },
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1.0,
+                0.5,
+                0.0
+              ]
+            },
+            {
+              "type": "minecraft:firework",
+              "default": 16711680.0
+            },
+            {
+              "type": "minecraft:grass",
+              "temperature": 0.5,
+              "downfall": 1.0
+            },
+            {
+              "type": "minecraft:map_color",
+              "default": 4603950.0
+            },
+            {
+              "type": "minecraft:potion",
+              "default": -13083194.0
+            },
+            {
+              "type": "minecraft:team",
+              "default": [
+                0.25,
+                0.5,
+                1.0
+              ]
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 2.0,
+              "default": 65280.0
+            }
+          ]
+        }
+      },
+      "expected": "{\"hand_animation_on_swap\":false,\"model\":{\"model\":\"_:m_orb\",\"tints\":[{\"type\":\"minecraft:constant\",\"value\":-1},{\"default\":[1,0.5,0],\"type\":\"minecraft:dye\"},{\"default\":16711680,\"type\":\"minecraft:firework\"},{\"downfall\":1,\"temperature\":0.5,\"type\":\"minecraft:grass\"},{\"default\":4603950,\"type\":\"minecraft:map_color\"},{\"default\":-13083194,\"type\":\"minecraft:potion\"},{\"default\":[0.25,0.5,1],\"type\":\"minecraft:team\"},{\"default\":65280,\"index\":2,\"type\":\"minecraft:custom_model_data\"}],\"type\":\"minecraft:model\"}}"
+    },
+    {
+      "name": "model_all_8_tints_and_flags_1_21_6",
+      "kind": "item",
+      "target_version": "1.21.6",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/tinted_orb": "_:m_orb"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:item/tinted_orb",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "hand_animation_on_swap": false,
+        "oversized_in_gui": true,
+        "swap_animation_scale": 1.5,
+        "unknown_top_flag": "strip_me",
+        "model": {
+          "type": "minecraft:model",
+          "model": "my_pack:item/tinted_orb",
+          "unknown_model_field": 99,
+          "transformation": {
+            "translation": [
+              0.0,
+              0.25,
+              -0.0
+            ],
+            "left_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "right_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": -1.0,
+              "extra_tint": 1
+            },
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1.0,
+                0.5,
+                0.0
+              ]
+            },
+            {
+              "type": "minecraft:firework",
+              "default": 16711680.0
+            },
+            {
+              "type": "minecraft:grass",
+              "temperature": 0.5,
+              "downfall": 1.0
+            },
+            {
+              "type": "minecraft:map_color",
+              "default": 4603950.0
+            },
+            {
+              "type": "minecraft:potion",
+              "default": -13083194.0
+            },
+            {
+              "type": "minecraft:team",
+              "default": [
+                0.25,
+                0.5,
+                1.0
+              ]
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 2.0,
+              "default": 65280.0
+            }
+          ]
+        }
+      },
+      "expected": "{\"hand_animation_on_swap\":false,\"model\":{\"model\":\"_:m_orb\",\"tints\":[{\"type\":\"minecraft:constant\",\"value\":-1},{\"default\":[1,0.5,0],\"type\":\"minecraft:dye\"},{\"default\":16711680,\"type\":\"minecraft:firework\"},{\"downfall\":1,\"temperature\":0.5,\"type\":\"minecraft:grass\"},{\"default\":4603950,\"type\":\"minecraft:map_color\"},{\"default\":-13083194,\"type\":\"minecraft:potion\"},{\"default\":[0.25,0.5,1],\"type\":\"minecraft:team\"},{\"default\":65280,\"index\":2,\"type\":\"minecraft:custom_model_data\"}],\"type\":\"minecraft:model\"},\"oversized_in_gui\":true}"
+    },
+    {
+      "name": "model_all_8_tints_and_flags_1_21_11",
+      "kind": "item",
+      "target_version": "1.21.11",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/tinted_orb": "_:m_orb"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:item/tinted_orb",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "hand_animation_on_swap": false,
+        "oversized_in_gui": true,
+        "swap_animation_scale": 1.5,
+        "unknown_top_flag": "strip_me",
+        "model": {
+          "type": "minecraft:model",
+          "model": "my_pack:item/tinted_orb",
+          "unknown_model_field": 99,
+          "transformation": {
+            "translation": [
+              0.0,
+              0.25,
+              -0.0
+            ],
+            "left_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "right_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": -1.0,
+              "extra_tint": 1
+            },
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1.0,
+                0.5,
+                0.0
+              ]
+            },
+            {
+              "type": "minecraft:firework",
+              "default": 16711680.0
+            },
+            {
+              "type": "minecraft:grass",
+              "temperature": 0.5,
+              "downfall": 1.0
+            },
+            {
+              "type": "minecraft:map_color",
+              "default": 4603950.0
+            },
+            {
+              "type": "minecraft:potion",
+              "default": -13083194.0
+            },
+            {
+              "type": "minecraft:team",
+              "default": [
+                0.25,
+                0.5,
+                1.0
+              ]
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 2.0,
+              "default": 65280.0
+            }
+          ]
+        }
+      },
+      "expected": "{\"hand_animation_on_swap\":false,\"model\":{\"model\":\"_:m_orb\",\"tints\":[{\"type\":\"minecraft:constant\",\"value\":-1},{\"default\":[1,0.5,0],\"type\":\"minecraft:dye\"},{\"default\":16711680,\"type\":\"minecraft:firework\"},{\"downfall\":1,\"temperature\":0.5,\"type\":\"minecraft:grass\"},{\"default\":4603950,\"type\":\"minecraft:map_color\"},{\"default\":-13083194,\"type\":\"minecraft:potion\"},{\"default\":[0.25,0.5,1],\"type\":\"minecraft:team\"},{\"default\":65280,\"index\":2,\"type\":\"minecraft:custom_model_data\"}],\"type\":\"minecraft:model\"},\"oversized_in_gui\":true,\"swap_animation_scale\":1.5}"
+    },
+    {
+      "name": "model_all_8_tints_and_flags_26_1",
+      "kind": "item",
+      "target_version": "26.1",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/tinted_orb": "_:m_orb"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:item/tinted_orb",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "hand_animation_on_swap": false,
+        "oversized_in_gui": true,
+        "swap_animation_scale": 1.5,
+        "unknown_top_flag": "strip_me",
+        "model": {
+          "type": "minecraft:model",
+          "model": "my_pack:item/tinted_orb",
+          "unknown_model_field": 99,
+          "transformation": {
+            "translation": [
+              0.0,
+              0.25,
+              -0.0
+            ],
+            "left_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "right_rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": -1.0,
+              "extra_tint": 1
+            },
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1.0,
+                0.5,
+                0.0
+              ]
+            },
+            {
+              "type": "minecraft:firework",
+              "default": 16711680.0
+            },
+            {
+              "type": "minecraft:grass",
+              "temperature": 0.5,
+              "downfall": 1.0
+            },
+            {
+              "type": "minecraft:map_color",
+              "default": 4603950.0
+            },
+            {
+              "type": "minecraft:potion",
+              "default": -13083194.0
+            },
+            {
+              "type": "minecraft:team",
+              "default": [
+                0.25,
+                0.5,
+                1.0
+              ]
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 2.0,
+              "default": 65280.0
+            }
+          ]
+        }
+      },
+      "expected": "{\"hand_animation_on_swap\":false,\"model\":{\"model\":\"_:m_orb\",\"tints\":[{\"type\":\"minecraft:constant\",\"value\":-1},{\"default\":[1,0.5,0],\"type\":\"minecraft:dye\"},{\"default\":16711680,\"type\":\"minecraft:firework\"},{\"downfall\":1,\"temperature\":0.5,\"type\":\"minecraft:grass\"},{\"default\":4603950,\"type\":\"minecraft:map_color\"},{\"default\":-13083194,\"type\":\"minecraft:potion\"},{\"default\":[0.25,0.5,1],\"type\":\"minecraft:team\"},{\"default\":65280,\"index\":2,\"type\":\"minecraft:custom_model_data\"}],\"transformation\":{\"left_rotation\":[0,0,0,1],\"right_rotation\":[0,0,0,1],\"scale\":[1,1,1],\"translation\":[0,0.25,0]},\"type\":\"minecraft:model\"},\"oversized_in_gui\":true,\"swap_animation_scale\":1.5}"
+    },
+    {
+      "name": "composite_empty_bundle_and_nested_models",
+      "kind": "item",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/layer_a": "_:la",
+          "my_pack:item/layer_b": "_:lb"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:item/layer_a",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/layer_b",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "model": {
+          "type": "minecraft:composite",
+          "extra_comp": true,
+          "models": [
+            {
+              "type": "minecraft:empty"
+            },
+            {
+              "type": "minecraft:bundle/selected_item",
+              "unused": 2
+            },
+            {
+              "type": "minecraft:model",
+              "model": "my_pack:item/layer_a",
+              "junk": "x"
+            },
+            {
+              "type": "minecraft:composite",
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "my_pack:item/layer_b"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "expected": "{\"model\":{\"models\":[{\"type\":\"minecraft:empty\"},{\"type\":\"minecraft:bundle/selected_item\"},{\"model\":\"_:la\",\"type\":\"minecraft:model\"},{\"models\":[{\"model\":\"_:lb\",\"type\":\"minecraft:model\"}],\"type\":\"minecraft:composite\"}],\"type\":\"minecraft:composite\"}}"
+    },
+    {
+      "name": "condition_all_rare_properties",
+      "kind": "item",
+      "target_version": "1.21.5",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/cond_fallback": "_:cf",
+          "my_pack:item/c_keybind": "_:c0",
+          "my_pack:item/c_view": "_:c1",
+          "my_pack:item/c_hascomp": "_:c2",
+          "my_pack:item/c_ext": "_:c3",
+          "my_pack:item/c_cast": "_:c4",
+          "my_pack:item/c_bundle": "_:c5",
+          "my_pack:item/c_carried": "_:c6",
+          "my_pack:item/c_selected": "_:c7",
+          "my_pack:item/c_broken": "_:c8",
+          "my_pack:item/c_damaged": "_:c9",
+          "my_pack:item/c_using": "_:c10",
+          "my_pack:item/c_cmd": "_:c11"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:item/cond_fallback",
+          "path_prefix": null
+        },
+        {
+          "kind": "data_component_type",
+          "id": "damage",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/c_keybind",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/c_view",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/c_hascomp",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/c_ext",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/c_cast",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/c_bundle",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/c_carried",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/c_selected",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/c_broken",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/c_damaged",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/c_using",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/c_cmd",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:keybind_down",
+          "unknown_cond_key": 11,
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "my_pack:item/c_keybind"
+          },
+          "on_false": {
+            "type": "minecraft:condition",
+            "property": "minecraft:view_entity",
+            "unknown_cond_key": 10,
+            "on_true": {
+              "type": "minecraft:model",
+              "model": "my_pack:item/c_view"
+            },
+            "on_false": {
+              "type": "minecraft:condition",
+              "property": "minecraft:has_component",
+              "unknown_cond_key": 9,
+              "on_true": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/c_hascomp"
+              },
+              "on_false": {
+                "type": "minecraft:condition",
+                "property": "minecraft:extended_view",
+                "unknown_cond_key": 8,
+                "on_true": {
+                  "type": "minecraft:model",
+                  "model": "my_pack:item/c_ext"
+                },
+                "on_false": {
+                  "type": "minecraft:condition",
+                  "property": "minecraft:fishing_rod/cast",
+                  "unknown_cond_key": 7,
+                  "on_true": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/c_cast"
+                  },
+                  "on_false": {
+                    "type": "minecraft:condition",
+                    "property": "minecraft:bundle/has_selected_item",
+                    "unknown_cond_key": 6,
+                    "on_true": {
+                      "type": "minecraft:model",
+                      "model": "my_pack:item/c_bundle"
+                    },
+                    "on_false": {
+                      "type": "minecraft:condition",
+                      "property": "minecraft:carried",
+                      "unknown_cond_key": 5,
+                      "on_true": {
+                        "type": "minecraft:model",
+                        "model": "my_pack:item/c_carried"
+                      },
+                      "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:selected",
+                        "unknown_cond_key": 4,
+                        "on_true": {
+                          "type": "minecraft:model",
+                          "model": "my_pack:item/c_selected"
+                        },
+                        "on_false": {
+                          "type": "minecraft:condition",
+                          "property": "minecraft:broken",
+                          "unknown_cond_key": 3,
+                          "on_true": {
+                            "type": "minecraft:model",
+                            "model": "my_pack:item/c_broken"
+                          },
+                          "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:damaged",
+                            "unknown_cond_key": 2,
+                            "on_true": {
+                              "type": "minecraft:model",
+                              "model": "my_pack:item/c_damaged"
+                            },
+                            "on_false": {
+                              "type": "minecraft:condition",
+                              "property": "minecraft:using_item",
+                              "unknown_cond_key": 1,
+                              "on_true": {
+                                "type": "minecraft:model",
+                                "model": "my_pack:item/c_using"
+                              },
+                              "on_false": {
+                                "type": "minecraft:condition",
+                                "property": "minecraft:custom_model_data",
+                                "unknown_cond_key": 0,
+                                "on_true": {
+                                  "type": "minecraft:model",
+                                  "model": "my_pack:item/c_cmd"
+                                },
+                                "on_false": {
+                                  "type": "minecraft:model",
+                                  "model": "my_pack:item/cond_fallback"
+                                },
+                                "index": 0.0
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "component": "minecraft:damage",
+              "ignore_default": true
+            }
+          },
+          "keybind": "key.sneak"
+        }
+      },
+      "expected": "{\"model\":{\"keybind\":\"key.sneak\",\"on_false\":{\"on_false\":{\"component\":\"minecraft:damage\",\"ignore_default\":true,\"on_false\":{\"on_false\":{\"on_false\":{\"on_false\":{\"on_false\":{\"on_false\":{\"on_false\":{\"on_false\":{\"on_false\":{\"index\":0,\"on_false\":{\"model\":\"_:cf\",\"type\":\"minecraft:model\"},\"on_true\":{\"model\":\"_:c11\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:custom_model_data\",\"type\":\"minecraft:condition\"},\"on_true\":{\"model\":\"_:c10\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:using_item\",\"type\":\"minecraft:condition\"},\"on_true\":{\"model\":\"_:c9\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:damaged\",\"type\":\"minecraft:condition\"},\"on_true\":{\"model\":\"_:c8\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:broken\",\"type\":\"minecraft:condition\"},\"on_true\":{\"model\":\"_:c7\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:selected\",\"type\":\"minecraft:condition\"},\"on_true\":{\"model\":\"_:c6\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:carried\",\"type\":\"minecraft:condition\"},\"on_true\":{\"model\":\"_:c5\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:bundle/has_selected_item\",\"type\":\"minecraft:condition\"},\"on_true\":{\"model\":\"_:c4\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:fishing_rod/cast\",\"type\":\"minecraft:condition\"},\"on_true\":{\"model\":\"_:c3\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:extended_view\",\"type\":\"minecraft:condition\"},\"on_true\":{\"model\":\"_:c2\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:has_component\",\"type\":\"minecraft:condition\"},\"on_true\":{\"model\":\"_:c1\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:view_entity\",\"type\":\"minecraft:condition\"},\"on_true\":{\"model\":\"_:c0\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:keybind_down\",\"type\":\"minecraft:condition\"}}"
+    },
+    {
+      "name": "condition_component_predicates",
+      "kind": "item",
+      "target_version": "1.21.5",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/custom_nbt_on": "_:nbt",
+          "my_pack:item/damaged_on": "_:dmg",
+          "my_pack:item/enchanted_on": "_:ench"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "data_component_predicate_type",
+          "id": "custom_data",
+          "path_prefix": null
+        },
+        {
+          "kind": "data_component_predicate_type",
+          "id": "damage",
+          "path_prefix": null
+        },
+        {
+          "kind": "data_component_predicate_type",
+          "id": "enchantments",
+          "path_prefix": null
+        },
+        {
+          "kind": "enchantment",
+          "id": "sharpness",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/custom_nbt_on",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/damaged_on",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/enchanted_on",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:condition",
+              "property": "minecraft:component",
+              "predicate": "minecraft:custom_data",
+              "value": {
+                "my_mod:tier": 3.0,
+                "nested": {
+                  "flag": true,
+                  "tag": "legendary"
+                }
+              },
+              "on_true": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/custom_nbt_on"
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "minecraft:component",
+              "predicate": "minecraft:damage",
+              "value": {
+                "damage": {
+                  "min": 10.0,
+                  "max": 100.0
+                },
+                "durability": 50.0,
+                "unknown_dmg_key": "strip_me"
+              },
+              "on_true": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/damaged_on"
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "minecraft:component",
+              "predicate": "minecraft:enchantments",
+              "value": [
+                {
+                  "enchantments": "minecraft:sharpness",
+                  "levels": {
+                    "min": 1.0,
+                    "max": 5.0
+                  },
+                  "unknown_ench_key": 1
+                }
+              ],
+              "on_true": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/enchanted_on"
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            }
+          ]
+        }
+      },
+      "expected": "{\"model\":{\"models\":[{\"on_false\":{\"type\":\"minecraft:empty\"},\"on_true\":{\"model\":\"_:nbt\",\"type\":\"minecraft:model\"},\"predicate\":\"minecraft:custom_data\",\"property\":\"minecraft:component\",\"type\":\"minecraft:condition\",\"value\":{\"my_mod:tier\":3,\"nested\":{\"flag\":true,\"tag\":\"legendary\"}}},{\"on_false\":{\"type\":\"minecraft:empty\"},\"on_true\":{\"model\":\"_:dmg\",\"type\":\"minecraft:model\"},\"predicate\":\"minecraft:damage\",\"property\":\"minecraft:component\",\"type\":\"minecraft:condition\",\"value\":{\"damage\":{\"max\":100,\"min\":10},\"durability\":50}},{\"on_false\":{\"type\":\"minecraft:empty\"},\"on_true\":{\"model\":\"_:ench\",\"type\":\"minecraft:model\"},\"predicate\":\"minecraft:enchantments\",\"property\":\"minecraft:component\",\"type\":\"minecraft:condition\",\"value\":[{\"enchantments\":\"minecraft:sharpness\",\"levels\":{\"max\":5,\"min\":1}}]}],\"type\":\"minecraft:composite\"}}"
+    },
+    {
+      "name": "range_dispatch_all_rare_numeric_properties",
+      "kind": "item",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/rd_compass": "_:r0",
+          "my_pack:item/rd_time": "_:r1",
+          "my_pack:item/rd_cycle": "_:r2",
+          "my_pack:item/rd_dur": "_:r3",
+          "my_pack:item/rd_count": "_:r4",
+          "my_pack:item/rd_dmg": "_:r5",
+          "my_pack:item/rd_bundle": "_:r6",
+          "my_pack:item/rd_xbow": "_:r7",
+          "my_pack:item/rd_cd": "_:r8",
+          "my_pack:item/rd_cmd": "_:r9",
+          "my_pack:item/rd_fallback": "_:rfb"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_compass",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_fallback",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_time",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_fallback",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_cycle",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_fallback",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_dur",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_fallback",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_count",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_fallback",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_dmg",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_fallback",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_bundle",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_fallback",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_xbow",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_fallback",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_cd",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_fallback",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_cmd",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/rd_fallback",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:compass",
+              "scale": 1.0,
+              "unknown_rd": true,
+              "entries": [
+                {
+                  "threshold": 0.5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/rd_compass"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/rd_fallback"
+              },
+              "target": "lodestone",
+              "wobble": false
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:time",
+              "scale": 1.0,
+              "unknown_rd": true,
+              "entries": [
+                {
+                  "threshold": 0.5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/rd_time"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/rd_fallback"
+              },
+              "source": "moon_phase",
+              "wobble": true
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:use_cycle",
+              "scale": 1.0,
+              "unknown_rd": true,
+              "entries": [
+                {
+                  "threshold": 0.5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/rd_cycle"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/rd_fallback"
+              },
+              "period": 20.0
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:use_duration",
+              "scale": 1.0,
+              "unknown_rd": true,
+              "entries": [
+                {
+                  "threshold": 0.5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/rd_dur"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/rd_fallback"
+              },
+              "remaining": true
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:count",
+              "scale": 1.0,
+              "unknown_rd": true,
+              "entries": [
+                {
+                  "threshold": 0.5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/rd_count"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/rd_fallback"
+              },
+              "normalize": false
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:damage",
+              "scale": 1.0,
+              "unknown_rd": true,
+              "entries": [
+                {
+                  "threshold": 0.5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/rd_dmg"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/rd_fallback"
+              },
+              "normalize": true
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:bundle/fullness",
+              "scale": 1.0,
+              "unknown_rd": true,
+              "entries": [
+                {
+                  "threshold": 0.5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/rd_bundle"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/rd_fallback"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:crossbow/pull",
+              "scale": 1.0,
+              "unknown_rd": true,
+              "entries": [
+                {
+                  "threshold": 0.5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/rd_xbow"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/rd_fallback"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:cooldown",
+              "scale": 1.0,
+              "unknown_rd": true,
+              "entries": [
+                {
+                  "threshold": 0.5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/rd_cd"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/rd_fallback"
+              }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "scale": 1.0,
+              "unknown_rd": true,
+              "entries": [
+                {
+                  "threshold": 0.5,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/rd_cmd"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "my_pack:item/rd_fallback"
+              },
+              "index": 1.0
+            }
+          ]
+        }
+      },
+      "expected": "{\"model\":{\"models\":[{\"entries\":[{\"model\":{\"model\":\"_:r0\",\"type\":\"minecraft:model\"},\"threshold\":0.5}],\"fallback\":{\"model\":\"_:rfb\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:compass\",\"scale\":1,\"target\":\"lodestone\",\"type\":\"minecraft:range_dispatch\",\"wobble\":false},{\"entries\":[{\"model\":{\"model\":\"_:r1\",\"type\":\"minecraft:model\"},\"threshold\":0.5}],\"fallback\":{\"model\":\"_:rfb\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:time\",\"scale\":1,\"source\":\"moon_phase\",\"type\":\"minecraft:range_dispatch\",\"wobble\":true},{\"entries\":[{\"model\":{\"model\":\"_:r2\",\"type\":\"minecraft:model\"},\"threshold\":0.5}],\"fallback\":{\"model\":\"_:rfb\",\"type\":\"minecraft:model\"},\"period\":20,\"property\":\"minecraft:use_cycle\",\"scale\":1,\"type\":\"minecraft:range_dispatch\"},{\"entries\":[{\"model\":{\"model\":\"_:r3\",\"type\":\"minecraft:model\"},\"threshold\":0.5}],\"fallback\":{\"model\":\"_:rfb\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:use_duration\",\"remaining\":true,\"scale\":1,\"type\":\"minecraft:range_dispatch\"},{\"entries\":[{\"model\":{\"model\":\"_:r4\",\"type\":\"minecraft:model\"},\"threshold\":0.5}],\"fallback\":{\"model\":\"_:rfb\",\"type\":\"minecraft:model\"},\"normalize\":false,\"property\":\"minecraft:count\",\"scale\":1,\"type\":\"minecraft:range_dispatch\"},{\"entries\":[{\"model\":{\"model\":\"_:r5\",\"type\":\"minecraft:model\"},\"threshold\":0.5}],\"fallback\":{\"model\":\"_:rfb\",\"type\":\"minecraft:model\"},\"normalize\":true,\"property\":\"minecraft:damage\",\"scale\":1,\"type\":\"minecraft:range_dispatch\"},{\"entries\":[{\"model\":{\"model\":\"_:r6\",\"type\":\"minecraft:model\"},\"threshold\":0.5}],\"fallback\":{\"model\":\"_:rfb\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:bundle/fullness\",\"scale\":1,\"type\":\"minecraft:range_dispatch\"},{\"entries\":[{\"model\":{\"model\":\"_:r7\",\"type\":\"minecraft:model\"},\"threshold\":0.5}],\"fallback\":{\"model\":\"_:rfb\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:crossbow/pull\",\"scale\":1,\"type\":\"minecraft:range_dispatch\"},{\"entries\":[{\"model\":{\"model\":\"_:r8\",\"type\":\"minecraft:model\"},\"threshold\":0.5}],\"fallback\":{\"model\":\"_:rfb\",\"type\":\"minecraft:model\"},\"property\":\"minecraft:cooldown\",\"scale\":1,\"type\":\"minecraft:range_dispatch\"},{\"entries\":[{\"model\":{\"model\":\"_:r9\",\"type\":\"minecraft:model\"},\"threshold\":0.5}],\"fallback\":{\"model\":\"_:rfb\",\"type\":\"minecraft:model\"},\"index\":1,\"property\":\"minecraft:custom_model_data\",\"scale\":1,\"type\":\"minecraft:range_dispatch\"}],\"type\":\"minecraft:composite\"}}"
+    },
+    {
+      "name": "select_all_rare_properties",
+      "kind": "item",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/s_xmas": "_:s0",
+          "my_pack:item/s_bs": "_:s1",
+          "my_pack:item/s_charge": "_:s2",
+          "my_pack:item/s_dim": "_:s3",
+          "my_pack:item/s_ent": "_:s4",
+          "my_pack:item/s_disp": "_:s5",
+          "my_pack:item/s_hand": "_:s6",
+          "my_pack:item/s_trim": "_:s7",
+          "my_pack:item/s_cmd": "_:s8"
+        },
+        "texture": {},
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:item/s_xmas",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/s_bs",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/s_charge",
+          "path_prefix": null
+        },
+        {
+          "kind": "dimension",
+          "id": "the_nether",
+          "path_prefix": null
+        },
+        {
+          "kind": "dimension",
+          "id": "the_end",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/s_dim",
+          "path_prefix": null
+        },
+        {
+          "kind": "entity_type",
+          "id": "player",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/s_ent",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/s_disp",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/s_hand",
+          "path_prefix": null
+        },
+        {
+          "kind": "trim_material",
+          "id": "gold",
+          "path_prefix": null
+        },
+        {
+          "kind": "trim_material",
+          "id": "diamond",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/s_trim",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/s_cmd",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:local_time",
+              "pattern": "MM-dd",
+              "locale": "en_US",
+              "time_zone": "UTC",
+              "unknown_sel": 1,
+              "cases": [
+                {
+                  "when": [
+                    "12-24",
+                    "12-25"
+                  ],
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/s_xmas"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:block_state",
+              "block_state_property": "facing",
+              "cases": [
+                {
+                  "when": [
+                    "north",
+                    "south"
+                  ],
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/s_bs"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:charge_type",
+              "cases": [
+                {
+                  "when": [
+                    "arrow",
+                    "rocket"
+                  ],
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/s_charge"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:context_dimension",
+              "cases": [
+                {
+                  "when": [
+                    "minecraft:the_nether",
+                    "minecraft:the_end"
+                  ],
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/s_dim"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:context_entity_type",
+              "cases": [
+                {
+                  "when": "minecraft:player",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/s_ent"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:display_context",
+              "cases": [
+                {
+                  "when": [
+                    "gui",
+                    "fixed"
+                  ],
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/s_disp"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:main_hand",
+              "cases": [
+                {
+                  "when": "left",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/s_hand"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:trim_material",
+              "cases": [
+                {
+                  "when": [
+                    "minecraft:gold",
+                    "minecraft:diamond"
+                  ],
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/s_trim"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:custom_model_data",
+              "index": 0.0,
+              "cases": [
+                {
+                  "when": [
+                    "alpha",
+                    "beta"
+                  ],
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/s_cmd"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "expected": "{\"model\":{\"models\":[{\"cases\":[{\"model\":{\"model\":\"_:s0\",\"type\":\"minecraft:model\"},\"when\":[\"12-24\",\"12-25\"]}],\"fallback\":{\"type\":\"minecraft:empty\"},\"locale\":\"en_US\",\"pattern\":\"MM-dd\",\"property\":\"minecraft:local_time\",\"time_zone\":\"UTC\",\"type\":\"minecraft:select\"},{\"block_state_property\":\"facing\",\"cases\":[{\"model\":{\"model\":\"_:s1\",\"type\":\"minecraft:model\"},\"when\":[\"north\",\"south\"]}],\"property\":\"minecraft:block_state\",\"type\":\"minecraft:select\"},{\"cases\":[{\"model\":{\"model\":\"_:s2\",\"type\":\"minecraft:model\"},\"when\":[\"arrow\",\"rocket\"]}],\"property\":\"minecraft:charge_type\",\"type\":\"minecraft:select\"},{\"cases\":[{\"model\":{\"model\":\"_:s3\",\"type\":\"minecraft:model\"},\"when\":[\"minecraft:the_nether\",\"minecraft:the_end\"]}],\"property\":\"minecraft:context_dimension\",\"type\":\"minecraft:select\"},{\"cases\":[{\"model\":{\"model\":\"_:s4\",\"type\":\"minecraft:model\"},\"when\":\"minecraft:player\"}],\"property\":\"minecraft:context_entity_type\",\"type\":\"minecraft:select\"},{\"cases\":[{\"model\":{\"model\":\"_:s5\",\"type\":\"minecraft:model\"},\"when\":[\"gui\",\"fixed\"]}],\"property\":\"minecraft:display_context\",\"type\":\"minecraft:select\"},{\"cases\":[{\"model\":{\"model\":\"_:s6\",\"type\":\"minecraft:model\"},\"when\":\"left\"}],\"property\":\"minecraft:main_hand\",\"type\":\"minecraft:select\"},{\"cases\":[{\"model\":{\"model\":\"_:s7\",\"type\":\"minecraft:model\"},\"when\":[\"minecraft:gold\",\"minecraft:diamond\"]}],\"property\":\"minecraft:trim_material\",\"type\":\"minecraft:select\"},{\"cases\":[{\"model\":{\"model\":\"_:s8\",\"type\":\"minecraft:model\"},\"when\":[\"alpha\",\"beta\"]}],\"index\":0,\"property\":\"minecraft:custom_model_data\",\"type\":\"minecraft:select\"}],\"type\":\"minecraft:composite\"}}"
+    },
+    {
+      "name": "select_component_equippable_and_cmd_1_21_5",
+      "kind": "item",
+      "target_version": "1.21.5",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/visor_equipped": "_:ve",
+          "my_pack:item/cmd_matched": "_:cm"
+        },
+        "texture": {
+          "my_pack:misc/visor_blur": "_:vb"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "data_component_type",
+          "id": "equippable",
+          "path_prefix": null
+        },
+        {
+          "kind": "equipment",
+          "id": "my_pack:visor",
+          "path_prefix": null
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:misc/visor_blur",
+          "path_prefix": null
+        },
+        {
+          "kind": "sound_event",
+          "id": "item.armor.equip_iron",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/visor_equipped",
+          "path_prefix": null
+        },
+        {
+          "kind": "data_component_type",
+          "id": "custom_model_data",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/cmd_matched",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:equippable",
+              "cases": [
+                {
+                  "when": {
+                    "slot": "head",
+                    "asset_id": "my_pack:visor",
+                    "camera_overlay": "my_pack:misc/visor_blur",
+                    "equip_sound": "minecraft:item.armor.equip_iron",
+                    "can_be_sheared": true,
+                    "shearing_sound": "minecraft:item.shears.snip",
+                    "unknown_eq_field": "strip_me"
+                  },
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/visor_equipped"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_model_data",
+              "cases": [
+                {
+                  "when": {
+                    "floats": [
+                      1.0,
+                      2.5,
+                      -0.0
+                    ],
+                    "flags": [
+                      true,
+                      false
+                    ],
+                    "strings": [
+                      "tier_1"
+                    ],
+                    "colors": [
+                      16711680.0
+                    ],
+                    "unknown_cmd_field": 123
+                  },
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/cmd_matched"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            }
+          ]
+        }
+      },
+      "expected": "{\"model\":{\"models\":[{\"cases\":[{\"model\":{\"model\":\"_:ve\",\"type\":\"minecraft:model\"},\"when\":{\"asset_id\":\"my_pack:visor\",\"camera_overlay\":\"_:vb\",\"equip_sound\":\"minecraft:item.armor.equip_iron\",\"slot\":\"head\"}}],\"component\":\"minecraft:equippable\",\"fallback\":{\"type\":\"minecraft:empty\"},\"property\":\"minecraft:component\",\"type\":\"minecraft:select\"},{\"cases\":[{\"model\":{\"model\":\"_:cm\",\"type\":\"minecraft:model\"},\"when\":{\"colors\":[16711680],\"flags\":[true,false],\"floats\":[1,2.5,0],\"strings\":[\"tier_1\"]}}],\"component\":\"minecraft:custom_model_data\",\"fallback\":{\"type\":\"minecraft:empty\"},\"property\":\"minecraft:component\",\"type\":\"minecraft:select\"}],\"type\":\"minecraft:composite\"}}"
+    },
+    {
+      "name": "select_component_equippable_and_cmd_1_21_6",
+      "kind": "item",
+      "target_version": "1.21.6",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/visor_equipped": "_:ve",
+          "my_pack:item/cmd_matched": "_:cm"
+        },
+        "texture": {
+          "my_pack:misc/visor_blur": "_:vb"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "data_component_type",
+          "id": "equippable",
+          "path_prefix": null
+        },
+        {
+          "kind": "equipment",
+          "id": "my_pack:visor",
+          "path_prefix": null
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:misc/visor_blur",
+          "path_prefix": null
+        },
+        {
+          "kind": "sound_event",
+          "id": "item.armor.equip_iron",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/visor_equipped",
+          "path_prefix": null
+        },
+        {
+          "kind": "data_component_type",
+          "id": "custom_model_data",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/cmd_matched",
+          "path_prefix": null
+        },
+        {
+          "kind": "sound_event",
+          "id": "item.shears.snip",
+          "path_prefix": null
+        }
+      ],
+      "input": {
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:equippable",
+              "cases": [
+                {
+                  "when": {
+                    "slot": "head",
+                    "asset_id": "my_pack:visor",
+                    "camera_overlay": "my_pack:misc/visor_blur",
+                    "equip_sound": "minecraft:item.armor.equip_iron",
+                    "can_be_sheared": true,
+                    "shearing_sound": "minecraft:item.shears.snip",
+                    "unknown_eq_field": "strip_me"
+                  },
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/visor_equipped"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_model_data",
+              "cases": [
+                {
+                  "when": {
+                    "floats": [
+                      1.0,
+                      2.5,
+                      -0.0
+                    ],
+                    "flags": [
+                      true,
+                      false
+                    ],
+                    "strings": [
+                      "tier_1"
+                    ],
+                    "colors": [
+                      16711680.0
+                    ],
+                    "unknown_cmd_field": 123
+                  },
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "my_pack:item/cmd_matched"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            }
+          ]
+        }
+      },
+      "expected": "{\"model\":{\"models\":[{\"cases\":[{\"model\":{\"model\":\"_:ve\",\"type\":\"minecraft:model\"},\"when\":{\"asset_id\":\"my_pack:visor\",\"camera_overlay\":\"_:vb\",\"can_be_sheared\":true,\"equip_sound\":\"minecraft:item.armor.equip_iron\",\"shearing_sound\":\"minecraft:item.shears.snip\",\"slot\":\"head\"}}],\"component\":\"minecraft:equippable\",\"fallback\":{\"type\":\"minecraft:empty\"},\"property\":\"minecraft:component\",\"type\":\"minecraft:select\"},{\"cases\":[{\"model\":{\"model\":\"_:cm\",\"type\":\"minecraft:model\"},\"when\":{\"colors\":[16711680],\"flags\":[true,false],\"floats\":[1,2.5,0],\"strings\":[\"tier_1\"]}}],\"component\":\"minecraft:custom_model_data\",\"fallback\":{\"type\":\"minecraft:empty\"},\"property\":\"minecraft:component\",\"type\":\"minecraft:select\"}],\"type\":\"minecraft:composite\"}}"
+    },
+    {
+      "name": "special_models_1_21_4",
+      "kind": "item",
+      "target_version": "1.21.4",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/sp_base": "_:sb"
+        },
+        "texture": {
+          "my_pack:entity/bed/royal": "_:bed",
+          "my_pack:entity/chest/vault": "_:ch",
+          "my_pack:entity/signs/hanging/oak_hang": "_:hs",
+          "my_pack:entity/dragon_head": "_:hd",
+          "my_pack:entity/shulker/shulk": "_:sh",
+          "my_pack:entity/signs/birch_sign": "_:ss"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/bed/royal",
+          "path_prefix": "entity/bed/"
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/chest/vault",
+          "path_prefix": "entity/chest/"
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/signs/hanging/oak_hang",
+          "path_prefix": "entity/signs/hanging/"
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/dragon_head",
+          "path_prefix": "entity/"
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/shulker/shulk",
+          "path_prefix": "entity/shulker/"
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/signs/birch_sign",
+          "path_prefix": "entity/signs/"
+        }
+      ],
+      "input": {
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:banner",
+                "color": "red",
+                "attachment": "wall",
+                "junk": 1
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:bed",
+                "texture": "my_pack:royal",
+                "part": "head"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:chest",
+                "texture": "my_pack:vault",
+                "openness": 0.5,
+                "chest_type": "left"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:conduit"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:decorated_pot"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:hanging_sign",
+                "wood_type": "oak",
+                "texture": "my_pack:oak_hang",
+                "attachment": "wall"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:head",
+                "kind": "dragon",
+                "texture": "my_pack:dragon_head",
+                "animation": 1.0
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:shield"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:shulker_box",
+                "texture": "my_pack:shulk",
+                "openness": 0.25,
+                "orientation": "up"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:standing_sign",
+                "wood_type": "birch",
+                "texture": "my_pack:birch_sign",
+                "attachement": "ground"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:trident"
+              }
+            }
+          ]
+        }
+      },
+      "expected": "{\"model\":{\"models\":[{\"base\":\"_:sb\",\"model\":{\"color\":\"red\",\"type\":\"minecraft:banner\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"texture\":\"_:bed\",\"type\":\"minecraft:bed\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"openness\":0.5,\"texture\":\"_:ch\",\"type\":\"minecraft:chest\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"type\":\"minecraft:conduit\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"type\":\"minecraft:decorated_pot\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"texture\":\"_:hs\",\"type\":\"minecraft:hanging_sign\",\"wood_type\":\"oak\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"animation\":1,\"kind\":\"dragon\",\"texture\":\"_:hd\",\"type\":\"minecraft:head\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"type\":\"minecraft:shield\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"openness\":0.25,\"orientation\":\"up\",\"texture\":\"_:sh\",\"type\":\"minecraft:shulker_box\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"texture\":\"_:ss\",\"type\":\"minecraft:standing_sign\",\"wood_type\":\"birch\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"type\":\"minecraft:trident\"},\"type\":\"minecraft:special\"}],\"type\":\"minecraft:composite\"}}"
+    },
+    {
+      "name": "special_models_26_1",
+      "kind": "item",
+      "target_version": "26.1",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/sp_base": "_:sb"
+        },
+        "texture": {
+          "my_pack:entity/bed/royal": "_:bed",
+          "my_pack:entity/chest/vault": "_:ch",
+          "my_pack:entity/signs/hanging/oak_hang": "_:hs",
+          "my_pack:entity/dragon_head": "_:hd",
+          "my_pack:entity/shulker/shulk": "_:sh",
+          "my_pack:entity/signs/birch_sign": "_:ss"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/bed/royal",
+          "path_prefix": "entity/bed/"
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/chest/vault",
+          "path_prefix": "entity/chest/"
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/signs/hanging/oak_hang",
+          "path_prefix": "entity/signs/hanging/"
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/dragon_head",
+          "path_prefix": "entity/"
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/shulker/shulk",
+          "path_prefix": "entity/shulker/"
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/signs/birch_sign",
+          "path_prefix": "entity/signs/"
+        }
+      ],
+      "input": {
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:banner",
+                "color": "red",
+                "attachment": "wall",
+                "junk": 1
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:bed",
+                "texture": "my_pack:royal",
+                "part": "head"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:chest",
+                "texture": "my_pack:vault",
+                "openness": 0.5,
+                "chest_type": "left"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:conduit"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:decorated_pot"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:hanging_sign",
+                "wood_type": "oak",
+                "texture": "my_pack:oak_hang",
+                "attachment": "wall"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:head",
+                "kind": "dragon",
+                "texture": "my_pack:dragon_head",
+                "animation": 1.0
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:shield"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:shulker_box",
+                "texture": "my_pack:shulk",
+                "openness": 0.25,
+                "orientation": "up"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:standing_sign",
+                "wood_type": "birch",
+                "texture": "my_pack:birch_sign",
+                "attachement": "ground"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:trident"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:book",
+                "open_angle": 30.0,
+                "page1": 0.25,
+                "page2": 0.75,
+                "extra_book": 1
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:copper_golem_statue",
+                "pose": "star",
+                "texture": "my_pack:textures/entity/copper_golem/statue.png"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:end_cube",
+                "effect": "gateway"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:player_head"
+              }
+            }
+          ]
+        }
+      },
+      "expected": "{\"model\":{\"models\":[{\"base\":\"_:sb\",\"model\":{\"attachment\":\"wall\",\"color\":\"red\",\"type\":\"minecraft:banner\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"part\":\"head\",\"texture\":\"_:bed\",\"type\":\"minecraft:bed\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"chest_type\":\"left\",\"openness\":0.5,\"texture\":\"_:ch\",\"type\":\"minecraft:chest\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"type\":\"minecraft:conduit\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"type\":\"minecraft:decorated_pot\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"attachment\":\"wall\",\"texture\":\"_:hs\",\"type\":\"minecraft:hanging_sign\",\"wood_type\":\"oak\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"animation\":1,\"kind\":\"dragon\",\"texture\":\"_:hd\",\"type\":\"minecraft:head\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"type\":\"minecraft:shield\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"openness\":0.25,\"texture\":\"_:sh\",\"type\":\"minecraft:shulker_box\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"attachement\":\"ground\",\"texture\":\"_:ss\",\"type\":\"minecraft:standing_sign\",\"wood_type\":\"birch\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"type\":\"minecraft:trident\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"open_angle\":30,\"page1\":0.25,\"page2\":0.75,\"type\":\"minecraft:book\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"pose\":\"star\",\"texture\":\"my_pack:textures/entity/copper_golem/statue.png\",\"type\":\"minecraft:copper_golem_statue\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"effect\":\"gateway\",\"type\":\"minecraft:end_cube\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"type\":\"minecraft:player_head\"},\"type\":\"minecraft:special\"}],\"type\":\"minecraft:composite\"}}"
+    },
+    {
+      "name": "special_models_26_2",
+      "kind": "item",
+      "target_version": "26.2",
+      "strip_unknown_fields": true,
+      "clean_numbers": true,
+      "remaps": {
+        "model": {
+          "my_pack:item/sp_base": "_:sb"
+        },
+        "texture": {
+          "my_pack:entity/bed/royal": "_:bed",
+          "my_pack:entity/chest/vault": "_:ch",
+          "my_pack:entity/signs/hanging/oak_hang": "_:hs",
+          "my_pack:entity/dragon_head": "_:hd",
+          "my_pack:entity/shulker/shulk": "_:sh",
+          "my_pack:entity/signs/birch_sign": "_:ss"
+        },
+        "font_texture": {},
+        "sound": {},
+        "font": {}
+      },
+      "expected_refs": [
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "model",
+          "id": "my_pack:item/sp_base",
+          "path_prefix": null
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/chest/vault",
+          "path_prefix": "entity/chest/"
+        },
+        {
+          "kind": "texture",
+          "id": "my_pack:entity/shulker/shulk",
+          "path_prefix": "entity/shulker/"
+        }
+      ],
+      "input": {
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:book",
+                "open_angle": 45.0,
+                "page1": 0.0,
+                "page2": 1.0
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:chest",
+                "texture": "my_pack:vault",
+                "openness": 1.0,
+                "chest_type": "right"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:end_cube",
+                "effect": "portal"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:shulker_box",
+                "texture": "my_pack:shulk",
+                "openness": 0.0,
+                "orientation": "down"
+              }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "my_pack:item/sp_base",
+              "model": {
+                "type": "minecraft:bed",
+                "texture": "my_pack:royal",
+                "part": "foot"
+              }
+            }
+          ]
+        }
+      },
+      "expected": "{\"model\":{\"models\":[{\"base\":\"_:sb\",\"model\":{\"open_angle\":45,\"page1\":0,\"page2\":1,\"type\":\"minecraft:book\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"chest_type\":\"right\",\"openness\":1,\"texture\":\"_:ch\",\"type\":\"minecraft:chest\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"effect\":\"portal\",\"type\":\"minecraft:end_cube\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"openness\":0,\"texture\":\"_:sh\",\"type\":\"minecraft:shulker_box\"},\"type\":\"minecraft:special\"},{\"base\":\"_:sb\",\"model\":{\"type\":\"minecraft:bed\"},\"type\":\"minecraft:special\"}],\"type\":\"minecraft:composite\"}}"
+    }
+  ]
+}

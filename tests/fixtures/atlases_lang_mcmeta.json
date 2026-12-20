@@ -1,0 +1,238 @@
+{
+  "cases": [
+    {
+      "name": "atlas_all_five_sources_and_unknown_strip_true",
+      "kind": "atlas",
+      "strip_unknown_fields": true,
+      "input": {
+        "_atlas_comment": "stripped",
+        "sources": [
+          {
+            "type": "minecraft:single",
+            "resource": "minecraft:block/stone",
+            "sprite": "my_pack:custom/stone_alias",
+            "extra_single": "drop"
+          },
+          {
+            "type": "minecraft:directory",
+            "source": "my_folder",
+            "prefix": "my_prefix/",
+            "extra_dir": 1
+          },
+          {
+            "type": "minecraft:filter",
+            "pattern": {
+              "namespace": "^my_pack$",
+              "path": "^unused/.*",
+              "extra_pattern": true
+            },
+            "extra_filter": "drop"
+          },
+          {
+            "type": "minecraft:unstitch",
+            "resource": "my_pack:sheets/icons",
+            "divisor_x": 16.00,
+            "divisor_y": 16.0,
+            "regions": [
+              {
+                "sprite": "my_pack:icon/heart",
+                "x": -0.0,
+                "y": 0.00,
+                "width": 2.00,
+                "height": 2.0,
+                "extra_region": "drop"
+              },
+              {
+                "sprite": "minecraft:icon/star",
+                "x": 2.50,
+                "y": 4.0,
+                "width": 1.50,
+                "height": 1.50
+              }
+            ],
+            "extra_unstitch": "drop"
+          },
+          {
+            "type": "minecraft:paletted_permutations",
+            "textures": [
+              "minecraft:trims/items/leggings_trim",
+              "my_pack:trims/custom_trim"
+            ],
+            "palette_key": "minecraft:trims/color_palettes/trim_palette",
+            "permutations": {
+              "gold": "minecraft:trims/color_palettes/gold",
+              "amber": "my_pack:palettes/amber"
+            },
+            "separator": "__",
+            "extra_palette": "drop"
+          },
+          {
+            "type": "my_mod:custom_sprite_source",
+            "custom_arg": 42.0
+          }
+        ]
+      },
+      "expected": "{\"sources\":[{\"resource\":\"block/stone\",\"sprite\":\"my_pack:custom/stone_alias\",\"type\":\"single\"},{\"prefix\":\"my_prefix/\",\"source\":\"my_folder\",\"type\":\"directory\"},{\"pattern\":{\"namespace\":\"^my_pack$\",\"path\":\"^unused/.*\"},\"type\":\"filter\"},{\"divisor_x\":16,\"divisor_y\":16,\"regions\":[{\"height\":2,\"sprite\":\"my_pack:icon/heart\",\"width\":2,\"x\":0,\"y\":0},{\"height\":1.5,\"sprite\":\"icon/star\",\"width\":1.5,\"x\":2.5,\"y\":4}],\"resource\":\"my_pack:sheets/icons\",\"type\":\"unstitch\"},{\"palette_key\":\"trims/color_palettes/trim_palette\",\"permutations\":{\"amber\":\"my_pack:palettes/amber\",\"gold\":\"trims/color_palettes/gold\"},\"separator\":\"__\",\"textures\":[\"trims/items/leggings_trim\",\"my_pack:trims/custom_trim\"],\"type\":\"paletted_permutations\"}]}"
+    },
+    {
+      "name": "atlas_all_five_sources_and_unknown_strip_false",
+      "kind": "atlas",
+      "strip_unknown_fields": false,
+      "input": {
+        "_atlas_comment": "kept",
+        "sources": [
+          {
+            "type": "minecraft:single",
+            "resource": "minecraft:block/stone",
+            "sprite": "my_pack:custom/stone_alias",
+            "extra_single": "keep"
+          },
+          {
+            "type": "minecraft:directory",
+            "source": "my_folder",
+            "prefix": "my_prefix/",
+            "extra_dir": 1.00
+          },
+          {
+            "type": "minecraft:filter",
+            "pattern": {
+              "namespace": "^my_pack$",
+              "path": "^unused/.*",
+              "extra_pattern": true
+            },
+            "extra_filter": "keep"
+          },
+          {
+            "type": "minecraft:unstitch",
+            "resource": "my_pack:sheets/icons",
+            "divisor_x": 16.00,
+            "divisor_y": 16.0,
+            "regions": [
+              {
+                "sprite": "my_pack:icon/heart",
+                "x": -0.0,
+                "y": 0.00,
+                "width": 2.00,
+                "height": 2.0,
+                "extra_region": "keep"
+              }
+            ],
+            "extra_unstitch": "keep"
+          },
+          {
+            "type": "minecraft:paletted_permutations",
+            "textures": [
+              "minecraft:trims/items/leggings_trim"
+            ],
+            "palette_key": "minecraft:trims/color_palettes/trim_palette",
+            "permutations": {
+              "gold": "minecraft:trims/color_palettes/gold"
+            },
+            "separator": "__",
+            "extra_palette": "keep"
+          },
+          {
+            "type": "my_mod:custom_sprite_source",
+            "custom_arg": 42.00
+          }
+        ]
+      },
+      "expected": "{\"_atlas_comment\":\"kept\",\"sources\":[{\"extra_single\":\"keep\",\"resource\":\"block/stone\",\"sprite\":\"my_pack:custom/stone_alias\",\"type\":\"single\"},{\"extra_dir\":1,\"prefix\":\"my_prefix/\",\"source\":\"my_folder\",\"type\":\"directory\"},{\"extra_filter\":\"keep\",\"pattern\":{\"extra_pattern\":true,\"namespace\":\"^my_pack$\",\"path\":\"^unused/.*\"},\"type\":\"filter\"},{\"divisor_x\":16,\"divisor_y\":16,\"extra_unstitch\":\"keep\",\"regions\":[{\"extra_region\":\"keep\",\"height\":2,\"sprite\":\"my_pack:icon/heart\",\"width\":2,\"x\":0,\"y\":0}],\"resource\":\"my_pack:sheets/icons\",\"type\":\"unstitch\"},{\"extra_palette\":\"keep\",\"palette_key\":\"trims/color_palettes/trim_palette\",\"permutations\":{\"gold\":\"trims/color_palettes/gold\"},\"separator\":\"__\",\"textures\":[\"trims/items/leggings_trim\"],\"type\":\"paletted_permutations\"},{\"custom_arg\":42,\"type\":\"my_mod:custom_sprite_source\"}]}"
+    },
+    {
+      "name": "lang_unsorted_unicode_and_formatting_codes",
+      "kind": "lang",
+      "input": {
+        "z.my_pack.last": "Last entry",
+        "item.my_pack.ruby_sword": "\u00A7cRuby Sword \u2764",
+        "chat.my_pack.multi": "Line 1\n\"Quoted\" \u65E5\u672C\u8A9E",
+        "a.my_pack.first": "First %1$s"
+      },
+      "expected": "{\"a.my_pack.first\":\"First %1$s\",\"chat.my_pack.multi\":\"Line 1\\n\\\"Quoted\\\" 日本語\",\"item.my_pack.ruby_sword\":\"§cRuby Sword ❤\",\"z.my_pack.last\":\"Last entry\"}"
+    },
+    {
+      "name": "lang_empty",
+      "kind": "lang",
+      "input": {},
+      "expected": "{}"
+    },
+    {
+      "name": "pack_mcmeta_legacy_and_modern_with_overlays_filter_and_custom_extras",
+      "kind": "pack_mcmeta",
+      "input": {
+        "pack": {
+          "description": {
+            "text": "My Pack",
+            "color": "gold"
+          },
+          "pack_format": 46,
+          "supported_formats": {
+            "min_inclusive": 34,
+            "max_inclusive": 69,
+            "extra_range_note": "keep"
+          },
+          "min_format": [69, 0],
+          "max_format": 84,
+          "extra_pack_key": "keep"
+        },
+        "overlays": {
+          "entries": [
+            {
+              "directory": "legacy_1_21_1",
+              "formats": [34, 46],
+              "extra_entry_key": true
+            },
+            {
+              "directory": "modern_26",
+              "min_format": 69,
+              "max_format": [84, 0]
+            }
+          ],
+          "extra_overlays_key": 1.00
+        },
+        "filter": {
+          "block": [
+            {
+              "namespace": "minecraft",
+              "path": "recipes/.*",
+              "extra_pat": "keep"
+            }
+          ],
+          "extra_filter_key": "keep"
+        },
+        "language": {
+          "custom_en": {
+            "name": "Custom",
+            "region": "US",
+            "bidirectional": false
+          }
+        },
+        "packobf": {
+          "version": 2.00,
+          "protected": true
+        }
+      },
+      "expected": "{\"filter\":{\"block\":[{\"extra_pat\":\"keep\",\"namespace\":\"minecraft\",\"path\":\"recipes/.*\"}],\"extra_filter_key\":\"keep\"},\"language\":{\"custom_en\":{\"bidirectional\":false,\"name\":\"Custom\",\"region\":\"US\"}},\"overlays\":{\"entries\":[{\"directory\":\"legacy_1_21_1\",\"extra_entry_key\":true,\"formats\":[34,46]},{\"directory\":\"modern_26\",\"max_format\":[84,0],\"min_format\":69}],\"extra_overlays_key\":1},\"pack\":{\"description\":{\"color\":\"gold\",\"text\":\"My Pack\"},\"extra_pack_key\":\"keep\",\"max_format\":84,\"min_format\":[69,0],\"pack_format\":46,\"supported_formats\":{\"extra_range_note\":\"keep\",\"max_inclusive\":69,\"min_inclusive\":34}},\"packobf\":{\"protected\":true,\"version\":2}}"
+    },
+    {
+      "name": "pack_mcmeta_minimal_legacy_int_formats",
+      "kind": "pack_mcmeta",
+      "input": {
+        "pack": {
+          "description": "Minimal Legacy Pack",
+          "pack_format": 34,
+          "supported_formats": 34
+        },
+        "overlays": {
+          "entries": [
+            {
+              "directory": "overlay_34",
+              "formats": 34
+            }
+          ]
+        }
+      },
+      "expected": "{\"overlays\":{\"entries\":[{\"directory\":\"overlay_34\",\"formats\":34}]},\"pack\":{\"description\":\"Minimal Legacy Pack\",\"pack_format\":34,\"supported_formats\":34}}"
+    }
+  ]
+}
